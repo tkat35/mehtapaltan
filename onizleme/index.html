@@ -24,7 +24,6 @@
     .kilit button:disabled { opacity: .6; cursor: wait; }
     .kilit .durum { min-height: 1.5em; margin: 0; font-size: .95rem; color: var(--rose); }
     .kilit .geri { display: inline-block; margin-top: 2rem; font-size: .85rem; color: var(--mist); }
-    .onizleme-rozeti { position: fixed; left: .75rem; bottom: .75rem; z-index: 50; font: .75rem/1 "Lora", Georgia, serif; color: #fbf7ef; background: rgba(86, 91, 58, .92); padding: .45rem .7rem; border-radius: 999px; }
   </style>
 </head>
 <body class="kilit">
@@ -153,10 +152,6 @@
 
         document.body.className = doc.body.className;
         document.body.replaceChildren(...[...doc.body.childNodes].map((n) => document.importNode(n, true)));
-        const rozet = document.createElement("span");
-        rozet.className = "onizleme-rozeti";
-        rozet.textContent = "Önizleme";
-        document.body.append(rozet);
 
         for (const yol of betikler) {
           if (!yol || !dosyalar.has(yol)) continue;
