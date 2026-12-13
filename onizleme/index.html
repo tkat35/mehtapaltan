@@ -96,7 +96,8 @@
       // Sitenin betiği görsel adresini setAttribute ile verir; adres daha baştan kasadaki dosyaya çevrilir.
       const asilSet = Element.prototype.setAttribute;
       Element.prototype.setAttribute = function (ad, deger) {
-        if (this.tagName === "IMG" && ad === "src") {
+        // Görseller ve videolar (video: src + kapak görseli poster, 2026-12-13)
+        if ((this.tagName === "IMG" && ad === "src") || (this.tagName === "VIDEO" && (ad === "src" || ad === "poster"))) {
           const yol = temizYol(deger);
           if (yol && dosyalar.has(yol)) deger = blobAdresi(yol);
         }
