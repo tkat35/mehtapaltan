@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Atölyeler sayfası süs çizimi (TKat, 2026-12-11, 2. sürüm): kitap yığını üstünde eski daktilo. Renkler style.css ile aynı. -->
+  <rect width="320" height="400" fill="#f3ecdf"/>
+  <circle cx="160" cy="196" r="128" fill="#f8f2e7"/>
+  <circle cx="160" cy="196" r="128" stroke="#b08a3e" stroke-width=".8" stroke-dasharray="2 6" opacity=".7"/>
+
+  <!-- Yıldızlar -->
+  <path d="M262 70l3.5 9 9 3.5-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5z" fill="#b08a3e"/>
+  <path d="M52 118l2.2 5.5 5.5 2.2-5.5 2.2-2.2 5.5-2.2-5.5-5.5-2.2 5.5-2.2z" fill="#b08a3e" opacity=".8"/>
+
+  <!-- Kâğıt (hafif eğik) -->
+  <g transform="rotate(-3 160 130)">
+    <path d="M111 62h98v132h-98z" fill="#fffdf8" stroke="#565b3a" stroke-width="1.2"/>
+    <path d="M126 84c10-4 22-4 32 0" stroke="#9c5546" stroke-width="1.5"/>
+    <path d="M126 98h68M126 108h68M126 118h68M126 128h52M126 142h68M126 152h68M126 162h40" stroke="#b08a3e" stroke-width=".9" opacity=".75"/>
+  </g>
+  <!-- Kâğıt tutucu -->
+  <path d="M96 172h128" stroke="#2f2a25" stroke-width="1.6"/>
+  <circle cx="128" cy="172" r="3" fill="#b08a3e"/><circle cx="192" cy="172" r="3" fill="#b08a3e"/>
+
+  <!-- Satır başı kolu -->
+  <path d="M74 186c-10-6-20-14-28-26" stroke="#2f2a25" stroke-width="3"/>
+  <circle cx="45" cy="158" r="5" fill="#b08a3e"/>
+
+  <!-- Merdane -->
+  <rect x="70" y="180" width="180" height="20" rx="10" fill="#474b30"/>
+  <path d="M80 186h160" stroke="#b08a3e" stroke-width=".8" opacity=".55"/>
+  <circle cx="60" cy="190" r="11" fill="#b08a3e"/><circle cx="60" cy="190" r="5" stroke="#f3ecdf" stroke-width="1.2"/>
+  <circle cx="260" cy="190" r="11" fill="#b08a3e"/><circle cx="260" cy="190" r="5" stroke="#f3ecdf" stroke-width="1.2"/>
+  <rect x="78" y="200" width="164" height="5" rx="2" fill="#2f2a25" opacity=".85"/>
+
+  <!-- Gövde -->
+  <path d="M86 205h148q16 0 20 15l14 72q1 8-7 8H59q-8 0-7-8l14-72q4-15 20-15z" fill="#565b3a"/>
+  <path d="M90 211h140" stroke="#f3ecdf" stroke-width=".8" opacity=".25"/>
+  <!-- Harf kolları penceresi -->
+  <path d="M110 205a50 44 0 0 0 100 0z" fill="#33361f"/>
+  <g stroke="#b08a3e" stroke-width="1" opacity=".9">
+    <path d="M160 208L114 214M160 208L118 225M160 208L125 234M160 208L134 241M160 208L146 246M160 208L160 248M160 208L174 246M160 208L186 241M160 208L195 234M160 208L202 225M160 208L206 214"/>
+  </g>
+  <rect x="155" y="204" width="10" height="6" rx="1" fill="#9c5546"/>
+  <!-- Şerit makaraları -->
+  <circle cx="92" cy="226" r="11" fill="#33361f" stroke="#b08a3e" stroke-width="1"/><circle cx="92" cy="226" r="3.5" fill="#b08a3e"/>
+  <circle cx="228" cy="226" r="11" fill="#33361f" stroke="#b08a3e" stroke-width="1"/><circle cx="228" cy="226" r="3.5" fill="#b08a3e"/>
+  <!-- Ad plakası -->
+  <rect x="140" y="262" width="40" height="9" rx="4.5" fill="#b08a3e"/>
+  <path d="M160 263.5l1.2 3 3 1.2-3 1.2-1.2 3-1.2-3-3-1.2 3-1.2z" fill="#565b3a"/>
+
+  <!-- Klavye -->
+  <path d="M50 296h220q8 0 8 8v34q0 8-8 8H50q-8 0-8-8v-34q0-8 8-8z" fill="#3d4128"/>
+  <g fill="#fbf7f0" stroke="#b08a3e" stroke-width="1.2">
+    <circle cx="70" cy="308" r="5.2"/><circle cx="90" cy="308" r="5.2"/><circle cx="110" cy="308" r="5.2"/><circle cx="130" cy="308" r="5.2"/><circle cx="150" cy="308" r="5.2"/><circle cx="170" cy="308" r="5.2"/><circle cx="190" cy="308" r="5.2"/><circle cx="210" cy="308" r="5.2"/><circle cx="230" cy="308" r="5.2"/><circle cx="250" cy="308" r="5.2"/>
+    <circle cx="80" cy="321" r="5.2"/><circle cx="100" cy="321" r="5.2"/><circle cx="120" cy="321" r="5.2"/><circle cx="140" cy="321" r="5.2"/><circle cx="160" cy="321" r="5.2"/><circle cx="180" cy="321" r="5.2"/><circle cx="200" cy="321" r="5.2"/><circle cx="220" cy="321" r="5.2"/><circle cx="240" cy="321" r="5.2"/>
+    <rect x="112" y="331" width="96" height="6" rx="3"/>
+  </g>
+  <rect x="62" y="346" width="16" height="4" rx="2" fill="#2f2a25"/><rect x="242" y="346" width="16" height="4" rx="2" fill="#2f2a25"/>
+
+  <!-- Kitap yığını -->
+  <g>
+    <rect x="66" y="350" width="192" height="14" rx="2" fill="#9c5546"/>
+    <path d="M78 357h50" stroke="#e8c98c" stroke-width="1.2"/><path d="M236 352v10" stroke="#f3ecdf" stroke-width="1" opacity=".5"/>
+    <rect x="54" y="364" width="210" height="15" rx="2" fill="#b08a3e"/>
+    <path d="M246 371.5h-70" stroke="#fbf7f0" stroke-width="1.2" opacity=".85"/><path d="M68 366v11" stroke="#565b3a" stroke-width="1" opacity=".5"/>
+    <rect x="62" y="379" width="200" height="15" rx="2" fill="#565b3a"/>
+    <path d="M74 386.5h60" stroke="#b08a3e" stroke-width="1.2"/><path d="M246 381v11" stroke="#b08a3e" stroke-width="1" opacity=".6"/>
+  </g>
+</svg>

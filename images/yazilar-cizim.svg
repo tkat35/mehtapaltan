@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Yazılar sayfası süs çizimi (TKat, 2026-12-11): gazete, dergi sayfası, dolma kalem. Renkler style.css ile aynı. -->
+  <!-- Arkadaki gazete -->
+  <g transform="rotate(-7 150 140)">
+    <rect x="40" y="38" width="190" height="210" rx="3" fill="#f3ecdf" stroke="#b08a3e" stroke-width="1.4"/>
+    <path d="M58 62h154" stroke="#565b3a" stroke-width="5"/>
+    <path d="M58 74h154" stroke="#b08a3e" stroke-width="1"/>
+    <path d="M58 88h70M58 98h70M58 108h70M58 118h70M58 128h62" stroke="#b08a3e" stroke-width="1" opacity=".75"/>
+    <rect x="140" y="86" width="72" height="44" fill="none" stroke="#b08a3e" stroke-width="1" opacity=".75"/>
+    <path d="M58 146h154M58 156h154M58 166h154M58 176h120M58 194h70M58 204h70M58 214h56M140 194h72M140 204h72M140 214h60" stroke="#b08a3e" stroke-width="1" opacity=".6"/>
+  </g>
+  <!-- Öndeki dergi sayfası -->
+  <g transform="rotate(5 245 150)">
+    <rect x="160" y="52" width="170" height="214" rx="3" fill="#fbf7f0" stroke="#565b3a" stroke-width="1.4"/>
+    <path d="M184 86c18-6 36-6 54 0" stroke="#9c5546" stroke-width="1.6"/>
+    <path d="M184 98h120" stroke="#565b3a" stroke-width="2.2"/>
+    <path d="M184 112h90" stroke="#565b3a" stroke-width="1.2" opacity=".8"/>
+    <path d="M184 132h122M184 142h122M184 152h122M184 162h122M184 172h104M184 190h122M184 200h122M184 210h122M184 220h86" stroke="#b08a3e" stroke-width="1" opacity=".7"/>
+    <path d="M294 242l4-9 4 9-9-5h10z" fill="#b08a3e" stroke="none" opacity=".9"/>
+  </g>
+  <!-- Dolma kalem -->
+  <g transform="rotate(-38 250 190)">
+    <rect x="206" y="184" width="96" height="13" rx="6.5" fill="#565b3a"/>
+    <rect x="270" y="184" width="6" height="13" fill="#b08a3e"/>
+    <path d="M300 188h-24" stroke="#b08a3e" stroke-width="1.4"/>
+    <path d="M206 186l-16 4.5 16 4.5z" fill="#2f2a25"/>
+    <path d="M190 190.5l-16 0" stroke="#b08a3e" stroke-width="1.3"/>
+    <path d="M174 186l-12 4.5 12 4.5z" fill="#b08a3e"/>
+  </g>
+  <!-- Mürekkep kıvrımı ve yıldızlar -->
+  <path d="M96 262c26-16 52 10 78-4s34-20 52-10" stroke="#9c5546" stroke-width="1.6" opacity=".85"/>
+  <path d="M352 40l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#b08a3e"/>
+  <path d="M28 214l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#b08a3e" opacity=".8"/>
+</svg>

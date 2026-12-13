@@ -1,0 +1,196 @@
+{
+  "_not": "Yazarlık mektepleri, eskiden yeniye. Metinler yazarın sosyal medya paylaşımlarından (yazım ve sıra düzeltmesi). Tarih kaynakları: knowledge/projeler/yazar-sitesi/atolyeler-kaynak.md. 2026-12-12: Akhisar, Sındırgı, Soma, Şehzadeler ve Saruhanlı metinleri yazarın gönderdiği resmî metinle değiştirildi (eski günlük notları git geçmişinde); dönemler de yazarın metninden. Haberler data/basin.json'daki atolye alanından gelir. Adların başındaki il öneki yazarın isteği (12.12).",
+  "mektepler": [
+    {
+      "id": "akhisar",
+      "ad": "Manisa – Akhisar Şeyh İsa Yazarlık Mektebi",
+      "donem": "Kasım 2017 – Mart 2019",
+      "vurgu": "İki dönem",
+      "yer": "Akhisar, Manisa",
+      "destek": "Akhisar Belediyesi",
+      "secki": { "baslik": "Şeyh İsa Yazarlık Okulu Seçkisi 2018 (Yazı Defteri + CD)", "url": "https://www.simurgkitabevi.com/seyh-isa-yazarlik-okulu-seckisi-2018-yazi-defteri-cd-2018" },
+      "notlar": [
+        {
+          "etiket": "Mektep hakkında",
+          "paragraflar": [
+            "Dönemin Akhisar Belediye Başkanı Salih Hızlı’nın desteğiyle, Akhisar Belediyesi bünyesinde ve Fahri Tuna’nın proje koordinatörlüğünde hayata geçirilen Şeyh İsa Yazarlık Mektebi, genç edebiyat ve sanat yeteneklerinin keşfedilmesi ve yetiştirilmesi amacıyla iki eğitim dönemi boyunca faaliyet göstermiştir.",
+            "Projenin ilk döneminde Fahri Tuna deneme ve portre, Bahtiyar Aslan şiir, Bengü Demiray ve Selnur Korkutan masal anlatıcılığı, Mehtap Altan ise öykü atölyesinde Akhisarlı gençlerle buluşmuştur.",
+            "İkinci dönemde Fahri Tuna deneme ve portre, Mehtap Altan öykü, Batuhan Kurt ise sinema ve yönetmenlik atölyelerinde eğitim vermiştir.",
+            "Edebiyat ve sanatın farklı disiplinlerini bir araya getiren bu ortak çalışma, gençlerin özgün anlatım dillerini geliştirmelerine ve üretimlerini görünür kılmalarına imkân sağlamıştır. İki dönem boyunca ortaya çıkan çalışmalar, edebî seçkiler ve kısa film çalışmalarıyla kalıcı hâle getirilmiştir."
+          ]
+        }
+      ],
+      "fotograflar": [
+        { "dosya": "akhisar/01.jpg", "alt": "Mehtap Altan, öğrencilerle tarihî bir yapının kemerli revakı önünde" },
+        { "dosya": "akhisar/02.jpg", "alt": "Atölye eğitmenleri ve öğrenciler kemerli revakın merdivenlerinde" },
+        { "dosya": "akhisar/03.jpg", "alt": "Mehtap Altan perdeye yansıtılan sunumun önünde ders anlatırken" },
+        { "dosya": "akhisar/04.jpg", "alt": "Atölyede defterine yazan bir öğrenci" },
+        { "dosya": "akhisar/05.jpg", "alt": "Duvarları hat ve kalem işiyle süslü tarihî bir derslikte atölye" },
+        { "dosya": "akhisar/06.jpg", "alt": "Yazarlık okulu öğrencileri ve eğitmenleri belediye salonunda toplu fotoğrafta" },
+        { "dosya": "akhisar/07.jpg", "alt": "Bir öğrenciye sertifikası verilirken" },
+        { "dosya": "akhisar/08.jpg", "alt": "Mehtap Altan, tarihî bir yapının avlusunda taş sekilere oturmuş öğrencilerle açık havada sohbet ederken" },
+        { "dosya": "akhisar/09.jpg", "alt": "Mehtap Altan, tarihî bir derslikte masada bilgisayarının başında ders anlatırken" },
+        { "dosya": "akhisar/10.jpg", "alt": "Öğrenciler ellerinde kitaplarıyla tarihî yapının revakında" },
+        { "dosya": "akhisar/11.jpg", "alt": "Mehtap Altan, belediye salonunda kürsünün önünde mikrofonla konuşurken" },
+        { "dosya": "akhisar/12.jpg", "alt": "Mehtap Altan, tarihî yapının bahçesinde iki konukla sohbet ederken" },
+        { "dosya": "akhisar/13.jpg", "alt": "Mavi beyaz kemerli tarihî yapının önünde eğitmenler ve konuklar" }
+      ]
+    },
+    {
+      "id": "sindirgi",
+      "ad": "Balıkesir – Sındırgı Makbule Efe Yazarlık Mektebi",
+      "donem": "2021 – 2022",
+      "yer": "Sındırgı, Balıkesir",
+      "destek": "Sındırgı Belediyesi, İlçe Kaymakamlığı ve İlçe Millî Eğitim Müdürlüğü",
+      "kitap": { "baslik": "Makbule Efe'nin Çocukları", "id": "makbule-efenin-cocuklari" },
+      "notlar": [
+        {
+          "etiket": "Mektep hakkında",
+          "paragraflar": [
+            "Dönemin Sındırgı Belediye Başkanı Ekrem Yavaş’ın fikir mimarlığında; Sındırgı Belediyesi, İlçe Kaymakamlığı ve İlçe Millî Eğitim Müdürlüğü iş birliğiyle hayata geçirilen Makbule Efe Yazarlık Mektebi, gençlerin edebî yeteneklerini keşfetmelerine ve kendi anlatım dillerini oluşturmalarına imkân sağlamak amacıyla gerçekleştirilmiştir.",
+            "Şair-Yazar Mehtap Altan’ın eğitmenliğinde yürütülen proje, atölye eğitimlerinin yanı sıra saha çalışmalarıyla da zenginleştirilmiş; gençlerin yaşadıkları coğrafyayı, insanı ve hayatı edebiyatın penceresinden okumalarına zemin hazırlanmıştır.",
+            "Millî Mücadele’nin kadın kahramanlarından Makbule Efe’nin adını taşıyan bu anlamlı proje, on beş genç kalemin öykülerinden oluşan ve Mehtap Altan tarafından derlenen Makbule Efe’nin Çocukları – Eski Günlerdeki Gibi adlı eserle taçlandırılmıştır.",
+            "Gençlerin kaleminde karşılık bulan bu edebî yolculuk, Sındırgı’nın kültürel hafızasına yeni bir kuşağın sesini kazandırmıştır."
+          ]
+        }
+      ],
+      "fotograflar": [
+        { "dosya": "sindirgi/01.jpg", "alt": "Kilimlerle döşeli yurt çadırında çember olmuş öğrenciler ve konuklar" },
+        { "dosya": "sindirgi/02.jpg", "alt": "Makbule Efe Yazarlık Mektebi tabelalı binanın önünde bir konuşma" },
+        { "dosya": "sindirgi/03.jpg", "alt": "Yazarlık mektebinin açılışında kurdele kesilirken" },
+        { "dosya": "sindirgi/04.jpg", "alt": "Ortasında taş dibek bulunan yurtta yere oturmuş öğrenciler" },
+        { "dosya": "sindirgi/05.jpg", "alt": "Minderler üzerinde küçük grup çalışması" },
+        { "dosya": "sindirgi/06.jpg", "alt": "Mehtap Altan dokuma tezgâhının önünde bilgisayarıyla çalışırken" },
+        { "dosya": "sindirgi/07.jpg", "alt": "Seçki tanıtımında öğrenciler, konuklar ve Mehtap Altan toplu fotoğrafta" },
+        { "dosya": "sindirgi/08.jpg", "alt": "Kitap tanıtımında Mehtap Altan ve konuklar, Sındırgı afişinin önünde" },
+        { "dosya": "sindirgi/09.jpg", "alt": "Öğrenciler ve eğitmenler yurt çadırının içinde toplu fotoğrafta" },
+        { "dosya": "sindirgi/10.jpg", "alt": "Kitap tanıtımı için asma gölgesinde kurulan masalar" },
+        { "dosya": "sindirgi/11.jpg", "alt": "Yurt çadırında kilimlerin üzerinde halka olmuş öğrenciler ve Mehtap Altan" },
+        { "dosya": "sindirgi/12.jpg", "alt": "Öğrenciler sınıfta yazı tahtasının önünde çalışırken" },
+        { "dosya": "sindirgi/13.jpg", "alt": "Öğrenciler, öğretmenler ve konuklar bir oturma salonunda toplu fotoğrafta" }
+      ]
+    },
+    {
+      "id": "soma",
+      "ad": "Manisa – Soma Zeher Ali Yazarlık Mektebi",
+      "donem": "Ekim 2022 – Haziran 2023",
+      "yer": "Soma, Manisa",
+      "destek": "Soma Belediyesi, İlçe Millî Eğitim Müdürlüğü ve İlçe Gençlik ve Spor Müdürlüğü",
+      "kitap": { "baslik": "Kara Elmas'ın İncileri – Zeher Ali'ye Mektuplar", "id": "kara-elmasin-incileri" },
+      "notlar": [
+        {
+          "etiket": "Mektep hakkında",
+          "paragraflar": [
+            "Dönemin Soma Belediye Başkanı Ali Tulup’un desteğiyle; Soma Belediyesi, İlçe Millî Eğitim Müdürlüğü ve İlçe Gençlik ve Spor Müdürlüğü iş birliğinde hayata geçirilen Zeher Ali Yazarlık Mektebi, genç edebiyat yeteneklerinin keşfedilmesi ve geliştirilmesi amacıyla gerçekleştirilmiştir.",
+            "Şair-Yazar Mehtap Altan’ın eğitmenliğinde yürütülen proje, gençlerin edebî becerilerini geliştirmenin yanı sıra yaşadıkları coğrafyanın tarihsel ve kültürel değerleriyle bağ kurmalarını, kendi seslerini ve özgün anlatım dillerini keşfetmelerini amaçlamıştır.",
+            "Adını Soma’nın Millî Mücadele kahramanlarından Zeher Ali’den alan yazarlık mektebi, 32 öğrencinin katılımıyla gerçekleştirilmiş; genç kalemlerin metinlerinden oluşan ve Mehtap Altan tarafından derlenen Kara Elmas’ın İncileri – Zeher Ali’ye Mektuplar adlı eserle taçlandırılmıştır. Kitabın tanıtım programı Haziran 2023’te tarihî Darkale’de gerçekleştirilmiştir.",
+            "Soma’nın kültürel hafızasıyla gençlerin hayal dünyasını buluşturan bu edebî yolculuk, şehrin geçmişiyle geleceği arasında kelimelerden bir köprü kurmuştur."
+          ]
+        }
+      ],
+      "fotograflar": [
+        { "dosya": "soma/01.jpg", "alt": "Duvarında kilimler asılı atölye odasında masa başındaki öğrenciler" },
+        { "dosya": "soma/02.jpg", "alt": "Mehtap Altan, Zeher Ali Yazarlık Mektebi panosunun önünde kürsüde konuşurken" },
+        { "dosya": "soma/03.jpg", "alt": "Mehtap Altan ve öğrenciler uzun masa etrafında çalışırken" },
+        { "dosya": "soma/04.jpg", "alt": "Öğrencilerin yazıp oynadığı tiyatro oyunundan bir sahne" },
+        { "dosya": "soma/05.jpg", "alt": "Oyunun oyuncuları kostümleriyle sahnede, Mehtap Altan aralarında" },
+        { "dosya": "soma/06.jpg", "alt": "Kitap tanıtımı töreninde protokol ve öğrenciler açık havada" },
+        { "dosya": "soma/07.jpg", "alt": "Öğrenciler, kitapların sergilendiği masanın arkasında" },
+        { "dosya": "soma/08.jpg", "alt": "Kitap tanıtımında öğrencilere belgeleri verilirken" },
+        { "dosya": "soma/09.jpg", "alt": "Öğrenciler ve konuklar, kilimlerle süslü atölye odasında toplu fotoğrafta" },
+        { "dosya": "soma/10.jpg", "alt": "Atölye odasında metinlerini okuyan öğrenciler" },
+        { "dosya": "soma/11.jpg", "alt": "Bir buluşmada konuklar ve öğrenciler salonda oturmuş dinlerken" },
+        { "dosya": "soma/12.jpg", "alt": "Öğrenciler ve Mehtap Altan, taş döşeli tarihî bir avluda" },
+        { "dosya": "soma/13.jpg", "alt": "Öğrencilerin tiyatro oyunundan bir sahne" }
+      ]
+    },
+    {
+      "id": "sehzadeler",
+      "ad": "Manisa – Şehzadeler Saruhan Bey Yazarlık Mektebi",
+      "donem": "Kasım 2023 – Mayıs 2024",
+      "yer": "Şehzadeler, Manisa",
+      "destek": "Şehzadeler Belediyesi",
+      "notlar": [
+        {
+          "etiket": "Mektep hakkında",
+          "paragraflar": [
+            "Dönemin Şehzadeler Belediye Başkanı Ömer Faruk Çelik’in görev sürecinde, Şehzadeler Belediyesi bünyesinde hayata geçirilen Saruhan Bey Yazarlık Mektebi, gençlerin edebî yeteneklerini keşfetmelerine ve yazma becerilerini geliştirmelerine imkân sağlamak amacıyla gerçekleştirilmiştir.",
+            "Şair-Yazar Mehtap Altan’ın rehberliğinde yürütülen atölye çalışmaları, gençlerin gözlem güçlerini geliştirmelerine, hayal dünyalarını yazıya aktarmalarına ve özgün anlatım dillerini oluşturmalarına yönelik bir eğitim süreci olarak şekillenmiştir.",
+            "Adını Manisa’nın tarihsel kimliğinin önemli isimlerinden Saruhan Bey’den alan proje, şehrin kültürel mirasıyla genç kuşakların edebî üretimini buluşturmayı amaçlamıştır."
+          ]
+        },
+        {
+          "etiket": "Projeye dair özel bir not",
+          "acik": true,
+          "paragraflar": [
+            "Eğitim sürecinde Mehtap Altan’ın rehberliğinde, Soma Zeher Ali Yazarlık Mektebi öğrencileri ile Şehzadeler Saruhan Bey Yazarlık Mektebi öğrencileri ortak bir atölye dersinde buluşturulmuştur.",
+            "Farklı ilçelerde aynı edebî heyecanı taşıyan gençlerin birbirlerini tanımaları, deneyimlerini paylaşmaları, birbirlerinin yazma serüvenlerinden beslenmeleri ve ortak bir üretim kültürü geliştirmeleri amaçlanmıştır.",
+            "Bu özel buluşma, edebiyatın bireysel bir üretim alanı olmasının yanı sıra dostluk, dayanışma ve birlikte öğrenme zemini olduğunu da ortaya koymuş; iki yazarlık mektebi arasında anlamlı bir gönül bağı kurulmasına vesile olmuştur."
+          ]
+        }
+      ],
+      "fotograflar": [
+        { "dosya": "sehzadeler/01.jpg", "alt": "Öğrenciler, Manisa'da tarihî bir caminin kalem işi süslemeli cephesi önünde" },
+        { "dosya": "sehzadeler/02.jpg", "alt": "Kütüphane salonunda masalar etrafında ders" },
+        { "dosya": "sehzadeler/03.jpg", "alt": "Halı üzerinde çember olmuş öğrenciler ve Mehtap Altan" },
+        { "dosya": "sehzadeler/04.jpg", "alt": "Yere oturarak yapılan bir söyleşi, önde kitaplar" },
+        { "dosya": "sehzadeler/05.jpg", "alt": "Halıtlı köyünde öğrenciler bir köylüyle sokak röportajı yaparken" },
+        { "dosya": "sehzadeler/06.jpg", "alt": "Mehtap Altan Halıtlı köyünde yaşlı bir köylüyle sohbet ederken" },
+        { "dosya": "sehzadeler/07.jpg", "alt": "Öğrenciler, Necip Fazıl Kısakürek Toplantı Salonu önünde" },
+        { "dosya": "sehzadeler/08.jpg", "alt": "Köy gezisinde bir öğrenci, yaşlı bir kadınla söyleşi yaparken" },
+        { "dosya": "sehzadeler/09.jpg", "alt": "Köy kahvesinde çay eşliğinde sohbet" },
+        { "dosya": "sehzadeler/10.jpg", "alt": "Salonda yere halka olmuş öğrenciler ve ortada kitaplar" },
+        { "dosya": "sehzadeler/11.jpg", "alt": "Öğrenciler ve Mehtap Altan salonda toplu fotoğrafta" },
+        { "dosya": "sehzadeler/12.jpg", "alt": "Salonda masalar etrafında konuklarla buluşma" },
+        { "dosya": "sehzadeler/13.jpg", "alt": "Mehtap Altan, salonda öğrencilerle ayakta sohbet ederken" }
+      ]
+    },
+    {
+      "id": "saruhanli",
+      "ad": "Manisa – Saruhanlı Uç Beyi Yazarlık Mektebi",
+      "donem": "6 Şubat 2025 – 18 Haziran 2025",
+      "yer": "Saruhanlı, Manisa",
+      "destek": "Saruhanlı İlçe Millî Eğitim Müdürlüğü, Saruhanlı Kaymakamlığı ve Saruhanlı Belediyesi",
+      "kitap": { "baslik": "Saruhan Bey'in Çocukları", "id": "saruhan-beyin-cocuklari" },
+      "odul": "Türkiye Dil ve Edebiyat Derneği Manisa Şubesi ödülü (2025)",
+      "notlar": [
+        {
+          "etiket": "Mektep hakkında",
+          "paragraflar": [
+            "Saruhanlı İlçe Millî Eğitim Müdürlüğü öncülüğünde, Saruhanlı Kaymakamlığı ve Belediye Başkanı Ekrem Cıllı’nın destekleriyle hayata geçirilen Saruhanlı Uç Beyi Yazarlık Mektebi, genç edebiyat yeteneklerinin keşfedilmesi ve yetiştirilmesi amacıyla gerçekleştirilmiştir.",
+            "Şair-Yazar Mehtap Altan’ın rehberliğinde yürütülen atölye çalışmaları; gençlerin gözlem güçlerini geliştirmelerine, edebî duyarlılık kazanmalarına, özgün anlatım dillerini oluşturmalarına ve yaşadıkları coğrafyanın kültürel değerleriyle bağ kurmalarına yönelik bir eğitim süreci olarak şekillenmiştir.",
+            "Genç kalemlerin özgün metinlerinden oluşan ve Mehtap Altan tarafından derlenen Saruhan Bey’in Çocukları adlı eser, projenin kalıcı ürünü olmuştur. Eser, özel prestij baskısının yanı sıra AZ Kitap tarafından da yayımlanarak geniş okur kitleleriyle buluşturulmuştur.",
+            "Kitabın tanıtım programı, 18 Haziran 2025 tarihinde Saruhanlı Serdar Yaralı Kültür Merkezi’nde gerçekleştirilmiştir.",
+            "Adını tarihsel bir şahsiyetten, gücünü gençlerin hayal dünyasından alan bu edebî yolculuk, Saruhanlı’nın kültürel hafızasına yeni kuşakların kaleminden anlamlı bir katkı sunmuştur."
+          ]
+        },
+        {
+          "etiket": "Projeye dair özel bir not",
+          "acik": true,
+          "paragraflar": [
+            "Saruhanlı Uç Beyi Yazarlık Mektebi, 17 Ocak 2026 tarihinde Türkiye Dil ve Edebiyat Derneği Manisa Şubesi tarafından düzenlenen 2025 Yılı Kültür, Sanat ve Edebiyat Ödülleri kapsamında ödüle layık görülmüştür.",
+            "Bu ödül, gençlerin edebî üretimlerine duyulan inancın, eğitim sürecinde ortaya konulan ortak emeğin ve edebiyatın yeni kuşaklarla buluşturulması yönündeki çalışmaların anlamlı bir karşılığı olmuştur."
+          ]
+        }
+      ],
+      "fotograflar": [
+        { "dosya": "saruhanli/03.jpg", "alt": "Açılış töreninde protokol masası" },
+        { "dosya": "saruhanli/01.jpg", "alt": "Mehtap Altan derste, masalarda defterlerine yazan öğrenciler" },
+        { "dosya": "saruhanli/02.jpg", "alt": "Yer minderlerinde atölye, önde bakır güğümler ve kilim" },
+        { "dosya": "saruhanli/04.jpg", "alt": "Öğrenciler ve Mehtap Altan, Saruhanlı Halk Eğitimi Merkezi önünde" },
+        { "dosya": "saruhanli/05.jpg", "alt": "Saruhanlı Uç Beyi Yazarlık Mektebi defteri, arkada yazan bir öğrenci" },
+        { "dosya": "saruhanli/06.jpg", "alt": "Köy meydanında yaşlılarla söyleşi" },
+        { "dosya": "saruhanli/07.jpg", "alt": "Öğrenciler ve Mehtap Altan sokakta röportaj yaparken" },
+        { "dosya": "saruhanli/08.jpg", "alt": "Bir kumaş satıcısıyla röportaj" },
+        { "dosya": "saruhanli/09.jpg", "alt": "Mehtap Altan, öğrenciler ve öğretmenleriyle yer sofrasında halka olmuş atölyede" },
+        { "dosya": "saruhanli/10.jpg", "alt": "Pembe duvarlı atölye odasında kilimlerin üzerinde yazan öğrenciler" },
+        { "dosya": "saruhanli/11.jpg", "alt": "Öğrenciler ve Mehtap Altan, Saruhanlı İlçe Millî Eğitim Müdürlüğü önünde" },
+        { "dosya": "saruhanli/12.jpg", "alt": "Köy sokağında öğrenciler bir köylüyle röportaj yaparken" },
+        { "dosya": "saruhanli/13.jpg", "alt": "Açılış buluşmasında geniş salonda masaların çevresinde öğrenciler ve konuklar" }
+      ],
+      "videolar": [
+        { "dosya": "video/saruhanli-odul.mp4", "kapak": "video/saruhanli-odul.jpg", "baslik": "Ödül töreni: Mehtap Altan ve öğrencileri, Türkiye Dil ve Edebiyat Derneği Manisa Şubesi 2025 Kültür, Sanat ve Edebiyat Ödülü" }
+      ]
+    }
+  ]
+}

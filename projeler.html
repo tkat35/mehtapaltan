@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeler · Mehtap Altan</title>
+  <meta name="description" content="Mehtap Altan'ın belediyelerle ve kendi girişimiyle yürüttüğü gezi-gözlem projeleri ve bu projelerden doğan kitaplar.">
+  <!-- paylaşım kartı -->
+  <link rel="canonical" href="https://mehtapaltan.com/projeler.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mehtap Altan">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Projeler · Mehtap Altan">
+  <meta property="og:description" content="Mehtap Altan&#x27;ın belediyelerle ve kendi girişimiyle yürüttüğü gezi-gözlem projeleri ve bu projelerden doğan kitaplar.">
+  <meta property="og:url" content="https://mehtapaltan.com/projeler.html">
+  <meta property="og:image" content="https://mehtapaltan.com/paylasim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mehtap Altan: şair, yazar, yazarlık eğitmeni">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /paylaşım kartı -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Mehtap Altan</a>
+    <nav class="site-nav" aria-label="Ana menü">
+      <ul>
+        <li><a href="eserler.html">Eserler</a></li>
+        <li><a href="atolyeler.html">Atölyeler</a></li>
+        <li><a href="projeler.html" aria-current="page">Projeler</a></li>
+        <li><a href="biyografi.html">Biyografi</a></li>
+        <li><a href="basin.html">Basında</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="icerik">
+    <div class="page-head with-art">
+      <img class="page-art" src="images/projeler-cizim.svg" alt="" width="380" height="280">
+      <p class="slide-label">Belediyeler ve kurumlar için</p>
+      <h1>Gezi-gözlem projeleri</h1>
+      <p class="ornament" aria-hidden="true">✦</p>
+      <p class="lede">Bir şehri yerinde gezip gözlemleyerek anlatan, sonunda kitaba dönüşen projeler. Belediyelerle birlikte ya da yazarın kendi girişimiyle yürütüldü.</p>    </div>
+
+    <section class="wrap" aria-labelledby="projeler-baslik">
+      <h2 id="projeler-baslik" class="sr-only">Projeler</h2>
+      <nav class="school-index" aria-label="Projeler">
+        <ol data-project-index></ol>
+      </nav>
+      <div class="schools" data-projects="data/projeler.json"></div>
+    </section>
+
+    <dialog class="lightbox" aria-label="Fotoğraf görüntüleyici">
+      <figure>
+        <img alt="">
+        <figcaption></figcaption>
+      </figure>
+      <button type="button" class="lightbox-btn prev" data-lb-prev aria-label="Önceki fotoğraf">‹</button>
+      <button type="button" class="lightbox-btn next" data-lb-next aria-label="Sonraki fotoğraf">›</button>
+      <button type="button" class="lightbox-btn close" data-lb-close aria-label="Kapat">×</button>
+    </dialog>
+
+    <section class="wrap" id="teklif" aria-labelledby="teklif-baslik">
+      <h2 id="teklif-baslik">Proje teklifi</h2>
+      <p class="ornament" aria-hidden="true">✦</p>
+      <ol class="steps">
+        <li><span>Belediyenizi ya da kurumunuzu, şehrinizi ve düşündüğünüz takvimi yazın.</span></li>
+        <li><span>Projenin kapsamı, süresi ve ortaya çıkacak kitap birlikte belirlenir.</span></li>
+        <li><span>Gezi ve gözlem çalışmaları şehrinizde yapılır, sonunda kitaba dönüşür.</span></li>
+      </ol>
+      <p><a class="button" href="iletisim.html?konu=proje#form">Proje teklifi gönder</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-name">Mehtap Altan <small>Şair, yazar, yazarlık eğitmeni</small></p>
+      <ul data-social aria-label="Sosyal medya"></ul>
+    </div>
+    <p class="footer-credit">© 2026 Mehtap Altan · Tasarım: TKat</p>
+  </footer>
+  <script src="js/main.js" type="module"></script>
+</body>
+</html>

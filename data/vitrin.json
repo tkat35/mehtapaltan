@@ -1,0 +1,29 @@
+{
+  "aciklama": "Ana sayfadaki kayan bant. Sıra burada nasılsa sayfada da öyledir; yeni kitap çıkınca en üste eklenir.",
+  "slaytlar": [
+    {
+      "etiket": "Yeni seri",
+      "baslik": "Yunus Emre ve Dokuz Şehir",
+      "altbaslik": "Dokuz şehir, dokuz öykü",
+      "metin": "Ortaokul öğrencileri için dokuz kitaplık öykü serisi. Bir sınıf dolusu çocuk, Yunus Emre'nin izinde Eskişehir'den Kula'ya Anadolu'nun dokuz şehrini dolaşıyor.",
+      "gorseller": ["images/kitaplar/ye-1.jpg", "images/kitaplar/ye-5.jpg", "images/kitaplar/ye-9.jpg"],
+      "dugme": { "metin": "Seriyi incele", "adres": "eserler.html#yunus-emre-ve-dokuz-sehir" }
+    },
+    {
+      "etiket": "Gezi-gözlem",
+      "baslik": "Antik Duvak / Smyrna",
+      "altbaslik": "İzmir'in duvağını aralayan bir gezi-gözlem",
+      "metin": "Smyrna'nın antik gölgesinden bugünün İzmir'ine; sokaklarında, insanlarında ve görünenin ardında saklı güzellikte bir yolculuk. Şehirler mi insanı kendi rengine boyar, yoksa insanlar mı şehri? Mehtap Altan bu sorunun cevabını İzmir'i anlatırken arıyor.",
+      "gorseller": ["images/kitaplar/antik-duvak.jpg"],
+      "dugme": { "metin": "Kitabı incele", "adres": "eserler.html#antik-duvak" }
+    },
+    {
+      "etiket": "Şiir",
+      "baslik": "Yakub'un Tünelleri",
+      "altbaslik": "AZ Kitap, 2025",
+      "metin": "Son şiir kitabından: “Rızam yoktur” der bir ses, rızam yoktur / masumiyetime dokunan karanlıklara…",
+      "gorseller": ["images/kitaplar/yakubun-tunelleri.jpg"],
+      "dugme": { "metin": "Kitabı incele", "adres": "eserler.html#yakubun-tunelleri" }
+    }
+  ]
+}

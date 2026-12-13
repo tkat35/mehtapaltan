@@ -1,0 +1,301 @@
+{
+  "_not": "Basında: yazar hakkında çıkan haber, söyleşi ve portre yazıları; Biyografi sayfasında yeniden eskiye (main.js). Kaynak: yazarın 2026-12-11'de ilettiği basın arşivi listesi + iki gazete kupürü (Masaüstü/Mehtap Altan basın). Her bağlantı 2026-12-11'de açılıp tarih ve başlık sayfadan alındı. kupur: images/basin/ altındaki dosya (küçüğü images/basin/k/). Yazarın kendi yazıları burada değil, data/yazilar.json'da. 2026-12-11 (Turan): önceki taramanın (yazilar-tarama.md B) doğrulanan kayıtları da eklendi. tarih yoksa (TRT 2 sayfasında yayın tarihi yok) liste sonunda tarihsiz; url yoksa (Akşam Kitap Eki, yalnız TEİS kaynakçasında) bağlantısız künye. 2026-12-12: yazarın ilettiği iki Saruhanlı kitap çalışması haberi (Manisa Aktif Haber 22.07.2025, Manisa Meydan 25.08.2025) eklendi; başlık ve tarih sayfadan alındı. Aynı listedeki Manisa Manşet haberi zaten vardı. 2026-12-12 (yazar): TRT 2 yayın tarihi 11.11.2025 20.00; Akhisar (Akhisar Press 11.11.2017, 25.03.2019; Manisa'nın Sesi 04.06.2018 s.4, manisa.bel.tr arşivi) ve Sındırgı (Gazete Merhaba 06.05.2022, Sındırgı Belediyesi 04.07.2022) mektep haberleri eklendi; aynı gün Soma (Soma Gündem 16.10.2022, Soma Olay 23.02.2023 ve 19.06.2023; Soma Olay başlıklarında yalnız büyük harf ve \"Mektepde\" yazımı düzeltildi). Tarih/başlık sayfadan. Aynı gün Saruhanlı Uç Beyi mektebi: Manisa Manşet 07.02.2025, TDED Manisa 18.06.2025, TDED 06.07.2025, Saruhanlı İlçe MEM 01.08.2025 (başlıklarda yalnız büyük harf ve \"kurulu üyelerimi z\" yazım hatası düzeltildi). Aynı gün mektebin TDED Manisa 2025 ödülü: TDED Manisa 18.01.2026 (tören haberi; yazarın adı geçmiyor) ve Saruhanlı Kardelen 23.01.2026 s.4 (Talha Değerli; PDF'ten okundu). Yazarın kendi yazısı (ör. Litros \"Zeher Ali ve Öz Kavuşmalar\") yazilar.json'da kalır, orada atolye alanıyla bağlanır. atolye / proje alanı: kayıt o mektebin (atolyeler.json) ya da projenin (projeler.json) metninin altında da listelenir.",
+  "basin": [
+    {
+      "tarih": "2025-11-15",
+      "yayin": "Manisa Manşet",
+      "sayfa": "12. sayfa",
+      "baslik": "Saruhanlı'nın Gizemli Öyküsü okuyucularla buluştu",
+      "tur": "haber",
+      "proje": "saruhanli",
+      "url": "https://www.manisamansetgazetesi.com/uploads/1763190747-pdf-15112025.pdf#page=12",
+      "ek": { "metin": "Haberin internet sürümü", "url": "https://www.manisamansetgazetesi.com/manisa-haberleri/saruhanlinin-gizemli-oykusu-kitabi-tanitildi/607600" },
+      "kupur": "manisa-manset-2025-11-15.jpg",
+      "kupur_alt": "Manisa Manşet gazetesinin 15 Kasım 2025 tarihli 12. sayfasında Saruhanlı'nın Gizemli Öyküsü kitabının tanıtım programı haberi ve fotoğrafları"
+    },
+    {
+      "tarih": "2025-08-25",
+      "yayin": "Manisa Meydan",
+      "baslik": "Manisa'nın o ilçesinin kitabı yazılıyor",
+      "tur": "haber",
+      "proje": "saruhanli",
+      "url": "https://www.manisameydangazetesi.com.tr/manisanin-o-ilcesinin-kitabi-yaziliyor/81199"
+    },
+    {
+      "tarih": "2025-07-22",
+      "yayin": "Manisa Aktif Haber",
+      "baslik": "“Saruhanlı Kitabı” çalışmaları hızla ilerliyor: Eylül/Ekim'de okuyucuyla buluşacak",
+      "tur": "haber",
+      "proje": "saruhanli",
+      "url": "https://www.manisaaktifhaber.com.tr/saruhanli-kitabi-calismalari-hizla-ilerliyor-eylulekimde-okuyucuyla-bulusacak"
+    },
+    {
+      "tarih": "2026-01-23",
+      "yayin": "Saruhanlı Kardelen",
+      "sayfa": "4. sayfa",
+      "yazar": "Talha Değerli",
+      "baslik": "Saruhanlı'da kelimelerle büyüyen bir hayalin, emekle taçlanan yolculuğu",
+      "tur": "haber",
+      "atolye": "saruhanli",
+      "url": "https://kardelengazetesi.com/resimler/2026-1/22/63849308207020.pdf#page=4"
+    },
+    {
+      "tarih": "2026-01-18",
+      "yayin": "Türkiye Dil ve Edebiyat Derneği Manisa Şubesi",
+      "baslik": "Manisa'da Kültür, Sanat ve Edebiyat Ödülleri sahiplerini buldu",
+      "tur": "odul",
+      "atolye": "saruhanli",
+      "url": "https://manisa.tded.org.tr/tr/manisada-kultur-sanat-ve-edebiyat-odulleri-sahiplerini-buldu"
+    },
+    {
+      "tarih": "2025-08-01",
+      "yayin": "Saruhanlı İlçe Millî Eğitim Müdürlüğü",
+      "baslik": "Saruhanlı Uç Beyi Yazarlık Mektebi tamamlandı",
+      "tur": "haber",
+      "atolye": "saruhanli",
+      "url": "https://saruhanli.meb.gov.tr/www/saruhanli-uc-beyi-yazarlik-mektebi-tamamlandi/icerik/1325/tr"
+    },
+    {
+      "tarih": "2025-07-06",
+      "yayin": "Türkiye Dil ve Edebiyat Derneği",
+      "baslik": "Manisa İrfan Meclisi'nde anlamlı buluşma: “Saruhanlı Uç Beyi Yazarlık Mektebi” edebiyatseverlerle buluştu",
+      "tur": "haber",
+      "atolye": "saruhanli",
+      "url": "https://www.tded.org.tr/tr/manisa-irfan-meclisinde-anlamli-bulusma-saruhanli-uc-beyi-yazarlik-mektebi-edebiyatseverlerle-bulustu"
+    },
+    {
+      "tarih": "2025-06-18",
+      "yayin": "Türkiye Dil ve Edebiyat Derneği Manisa Şubesi",
+      "baslik": "Saruhanlı Uçbeyi Yazarlık Mektebi kapanış törenine kurul üyelerimiz Mustafa Ali Öztürk ve Hanife Baran iştirak etti",
+      "tur": "haber",
+      "atolye": "saruhanli",
+      "url": "https://manisa.tded.org.tr/tr/saruhanli-ucbeyi-yazarlik-mektebi-kapanis-torenine-kurulu-uyelerimi-zmustafa-ali-ozturk-ve-hanife-baran-istirak-etti"
+    },
+    {
+      "tarih": "2025-02-07",
+      "yayin": "Manisa Manşet",
+      "baslik": "Saruhanlı'da genç yazarlar yetişecek",
+      "tur": "haber",
+      "atolye": "saruhanli",
+      "url": "https://www.manisamansetgazetesi.com/manisa-haberleri/saruhanlida-genc-yazarlar-yetisecek/61355"
+    },
+    {
+      "tarih": "2023-06-19",
+      "yayin": "Soma Olay",
+      "baslik": "Kitap tanıtımı yapıldı",
+      "tur": "haber",
+      "atolye": "soma",
+      "url": "https://www.somaolay.com.tr/kitap-tanitimi-yapildi/"
+    },
+    {
+      "tarih": "2023-02-23",
+      "yayin": "Soma Olay",
+      "baslik": "Mektepte 9. hafta geride kaldı",
+      "tur": "haber",
+      "atolye": "soma",
+      "url": "https://www.somaolay.com.tr/mektepde-9-hafta-geride-kaldi/"
+    },
+    {
+      "tarih": "2022-10-16",
+      "yayin": "Soma Gündem",
+      "baslik": "Soma Zeher Ali Yazarlık Mektebi açıldı",
+      "tur": "haber",
+      "atolye": "soma",
+      "url": "https://www.somagundem.com/soma-zeher-ali-yazarlik-mektebi-acildi.html"
+    },
+    {
+      "tarih": "2022-07-04",
+      "yayin": "Sındırgı Belediyesi",
+      "baslik": "Geleceğe Örnek Proje, Makbule Efe'nin Çocukları Kitap Lansmanı Gerçekleşti",
+      "tur": "haber",
+      "atolye": "sindirgi",
+      "url": "https://www.sindirgi.bel.tr/News/Detail/1922"
+    },
+    {
+      "tarih": "2022-05-06",
+      "yayin": "Gazete Merhaba",
+      "baslik": "Öğrenciler Sındırgı'nın Güzelliklerini İncelediler",
+      "tur": "haber",
+      "atolye": "sindirgi",
+      "url": "https://gazetemerhaba.com/ogrenciler-sindirginin-guzelliklerini-incelediler"
+    },
+    {
+      "tarih": "2019-03-25",
+      "yayin": "Akhisar Press",
+      "baslik": "Akhisar Belediyesi Şeyh İsa Yazarlık Okulu İkinci Dönemi Sona Erdi",
+      "tur": "haber",
+      "atolye": "akhisar",
+      "url": "https://www.akhisarpress.com/akhisar-belediyesi-seyh-isa-yazarlik-okulu-ikinci-donemi-sona-erdi"
+    },
+    {
+      "tarih": "2018-06-04",
+      "yayin": "Manisa'nın Sesi",
+      "sayfa": "4. sayfa",
+      "baslik": "Şeyh İsa Yazarlık Okulu'nda maraton sona erdi",
+      "tur": "haber",
+      "atolye": "akhisar",
+      "url": "https://www.manisa.bel.tr/upload/icerik/dosya/5c681f37b5674897b2bf3b0a4372dc51.pdf#page=4"
+    },
+    {
+      "tarih": "2017-11-11",
+      "yayin": "Akhisar Press",
+      "baslik": "Akhisar'da Yazarlık Okulu açıldı",
+      "tur": "haber",
+      "atolye": "akhisar",
+      "url": "https://www.akhisarpress.com/akhisarda-yazarlik-okulu-acildi"
+    },
+    {
+      "tarih": "2025-04",
+      "yayin": "Vaveyla",
+      "sayfa": "5. sayı (Nisan–Mayıs 2025)",
+      "baslik": "Şair Mehtap Altan ile söyleşi",
+      "tur": "soylesi",
+      "url": "https://www.dergicilikokulu.com/vaveyla-dergisi/sayi-5"
+    },
+    {
+      "tarih": "2024-12-25",
+      "yayin": "Sanat Alemi",
+      "baslik": "ESKADER 2024 Kültür Sanat Ödülleri: deneme ödülü Mıntıka'ya",
+      "tur": "odul",
+      "url": "https://www.sanatalemi.com.tr/eskader-2024-kultur-sanat-odulleri-aciklandi-aciklamali-gerekceli/",
+      "kupur": "eskader-2024-plaket.jpg",
+      "kupur_alt": "ESKADER 2024 Deneme Ödülü plaketi: çini desenli tabak üzerinde “Sayın Mehtap Altan, ESKADER 2024 Deneme Ödülü, 24 Mayıs 2025, Fatma Ersem Yargıcı, Eskader Başkanı” yazısı"
+    },
+    {
+      "tarih": "2025-05-09",
+      "yayin": "İzdiham",
+      "baslik": "Mehtap Altan'ın yeni şiir kitabı çıktı: Yakub'un Tünelleri",
+      "tur": "haber",
+      "url": "https://www.izdiham.com/mehtap-altanin-yeni-siir-kitabi-cikti-yakubun-tunelleri/"
+    },
+    {
+      "tarih": "2023-12-27",
+      "yayin": "İstiklal",
+      "sayfa": "4. sayfa",
+      "yazar": "Uğur Canbolat",
+      "baslik": "Beyaz Ağıt ve Tebessüm Mahcubiyeti",
+      "tur": "soylesi",
+      "url": "https://www.istiklal.com.tr/kultur-sanat/beyaz-agit-ve-tebessum-mahcubiyeti-814713h",
+      "ek": { "metin": "Gazete sayfası (PDF)", "url": "https://cdn.istiklal.com.tr/gazette/2832/2832.pdf#page=4" },
+      "kupur": "istiklal-2023-12-27.jpg",
+      "kupur_alt": "İstiklal gazetesinin 27 Aralık 2023 tarihli 4. sayfası: Uğur Canbolat'ın Tenha Sohbetler dizisinde Mehtap Altan ile söyleşisi, Beyaz Ağıt ve Tebessüm Mahcubiyeti"
+    },
+    {
+      "tarih": "2022-03-25",
+      "yayin": "Gölmarmara İlçe Millî Eğitim Müdürlüğü",
+      "baslik": "Şair yazar Mehtap Altan Gölmarmara'da öğrencilerle buluştu",
+      "tur": "haber",
+      "url": "https://golmarmara.meb.gov.tr/www/sair-yazar-mehtap-altan-golmarmara039da-ogrencilerle-bulustu/icerik/673"
+    },
+    {
+      "tarih": "2021-02-10",
+      "yayin": "Türkiye Yazarlar Birliği",
+      "yazar": "Fahri Tuna",
+      "baslik": "Mehtap Altan; İmgeler Kraliçesi",
+      "tur": "portre",
+      "url": "https://www.tyb.org.tr/mehtap-altan-imgeler-kralicesi-47852h.htm",
+      "ek": { "metin": "Yeni Sakarya'da da yayımlandı", "url": "https://www.yenisakarya.com/mehtap-altan-imgeler-kralicesi" }
+    },
+    {
+      "tarih": "2017-04-07",
+      "yayin": "İskenderun Gazetesi",
+      "baslik": "Şair-yazar Mehtap Altan'dan öğrencilerle keyifli sohbet",
+      "tur": "haber",
+      "url": "https://www.iskenderungazetesi.com/sair-yazar-mehtap-altandan-ogrencilerle-keyifli-sohbet/"
+    },
+    {
+      "tarih": "2017-02-17",
+      "yayin": "Yeni Sakarya",
+      "baslik": "Yazmak en zararsız kavga şeklidir",
+      "tur": "haber",
+      "url": "https://www.yenisakarya.com/yazmak-en-zararsiz-kavga-seklidir"
+    },
+    {
+      "tarih": "2017-05-09",
+      "yayin": "Akşam Kitap Eki",
+      "yazar": "Onur Akbaş",
+      "baslik": "Mehtap Altan röportajı",
+      "tur": "soylesi"
+    },
+    {
+      "tarih": "2016-03-02",
+      "yayin": "İzdiham",
+      "yazar": "Yunus Meşe",
+      "baslik": "Mehtap Altan'ın İmgenar Sokağı",
+      "tur": "inceleme",
+      "url": "https://www.izdiham.com/mehtap-altanin-imgenar-sokagi/"
+    },
+    {
+      "tarih": "2015-03-24",
+      "yayin": "Röportajlık",
+      "sayfa": "Hayal Bilgisi 15. sayıdan",
+      "baslik": "Mehtap Altan ile İmgenâr Sokağı'nda söyleşi",
+      "tur": "soylesi",
+      "url": "https://roportajlik.com/mehtap-altan-ile-imgenar-sokaginda-soylesi/"
+    },
+    {
+      "tarih": "2015-02-26",
+      "yayin": "Çorum Haber",
+      "baslik": "Mehtap Altan, kitaplarını imzaladı",
+      "tur": "haber",
+      "url": "https://corumhaber.net/mehtap-altan-kitaplarini-imzaladi"
+    },
+    {
+      "tarih": "2015-02-26",
+      "yayin": "Çorum Haber",
+      "baslik": "Yazar Mehtap Altan öğrencilerle buluştu",
+      "tur": "haber",
+      "url": "https://corumhaber.net/yazar-mehtap-altan-ogrencilerle-bulustu"
+    },
+    {
+      "tarih": "2025-11-11",
+      "yayin": "TRT 2",
+      "sayfa": "Edebiyat Dünyası, 72. bölüm, saat 20.00",
+      "yazar": "Erkan Şimşek",
+      "baslik": "Mehtap Altan | Edebiyat Dünyası",
+      "tur": "program",
+      "url": "https://www.trt2.com.tr/edebiyat/edebiyat-dunyasi/mehtap-altan-or-edebiyat-dunyasi-or-72-bolum-28473397",
+      "ek": { "metin": "YouTube'da izle", "url": "https://www.youtube.com/watch?v=wmawXipBm-A" }
+    },
+    {
+      "tarih": "2024-01-24",
+      "yayin": "Sanat Alemi",
+      "yazar": "Fahri Tuna",
+      "baslik": "İmgeler Kraliçesi yazar Mehtap Altan'dan neşeli hâtıralar",
+      "tur": "portre",
+      "url": "https://sanatalemi.com.tr/imgeler-kralicesi-yazar-mehtap-altandan-neseli-hatiralar/"
+    },
+    {
+      "tarih": "2023-12-31",
+      "yayin": "Milat",
+      "yazar": "Nuray Alper",
+      "baslik": "Kitap molası XXXVIII: Antik Duvak Smyrna",
+      "tur": "inceleme",
+      "proje": "izmir",
+      "url": "https://www.milatgazetesi.com/-kitap-molasi-xxxviii-antik-duvak-smyrna-3800"
+    },
+    {
+      "tarih": "2021-07-08",
+      "yayin": "Türkiye Günlüğü",
+      "baslik": "Mehtap Altan: Doğal Şehrin Hikâyesi",
+      "tur": "tanitim",
+      "proje": "sindirgi",
+      "url": "https://www.turkiyegunlugu.net/mehtap-altan-dogal-sehrin-hikayesi"
+    },
+    {
+      "tarih": "2018-12-12",
+      "yayin": "Dünya Bizim",
+      "yazar": "Recep Şükrü Güngör",
+      "baslik": "Rüya ile hayal arasında",
+      "tur": "inceleme",
+      "url": "https://www.dunyabizim.com/ruya-ile-hayal-arasinda"
+    },
+    {
+      "yayin": "Saruhanlı Belediyesi",
+      "baslik": "Saruhanlı'da genç yazarlar yetişecek: Saruhanlı Uç Beyi Yazarlık Mektebi",
+      "tur": "haber",
+      "atolye": "saruhanli",
+      "url": "https://saruhanli.bel.tr/haber-icerik.php?icerik_id=477"
+    }
+  ]
+}

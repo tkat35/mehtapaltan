@@ -3,101 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mehtap Altan | Şair, Yazar ve Yazarlık Eğitmeni</title>
-  <meta name="description" content="Şair ve yazar Mehtap Altan'ın web sitesi. Kitapları, yazarlık atölyeleri, biyografisi ve iletişim bilgileri çok yakında burada.">
+  <title>Mehtap Altan · Şair ve yazar</title>
+  <meta name="description" content="Şair ve yazar Mehtap Altan: kitapları, dergi ve gazete yazıları, yazarlık atölyeleri, gezi-gözlem projeleri, biyografi ve iletişim.">
+  <!-- paylaşım kartı -->
   <link rel="canonical" href="https://mehtapaltan.com/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-
-  <!-- Paylaşım önizlemesi (WhatsApp, Facebook, X) -->
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="Mehtap Altan">
-  <meta property="og:title" content="Mehtap Altan | Şair, Yazar ve Yazarlık Eğitmeni">
-  <meta property="og:description" content="Kitapları, yazarlık atölyeleri ve iletişim bilgileri çok yakında burada.">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Mehtap Altan · Şair ve yazar">
+  <meta property="og:description" content="Şair ve yazar Mehtap Altan: kitapları, dergi ve gazete yazıları, yazarlık atölyeleri, gezi-gözlem projeleri, biyografi ve iletişim.">
   <meta property="og:url" content="https://mehtapaltan.com/">
-  <meta property="og:image" content="https://mehtapaltan.com/paylasim.png">
+  <meta property="og:image" content="https://mehtapaltan.com/paylasim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mehtap Altan, şair ve yazar">
+  <meta property="og:image:alt" content="Mehtap Altan: şair, yazar, yazarlık eğitmeni">
   <meta name="twitter:card" content="summary_large_image">
-
-  <!-- Google için kişi bilgisi: bu site Mehtap Altan'a ait, resmî profilleri şunlar -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://mehtapaltan.com/#kisi",
-        "name": "Mehtap Altan",
-        "alternateName": "İmgeler Kraliçesi",
-        "jobTitle": "Şair, yazar, yazarlık eğitmeni",
-        "url": "https://mehtapaltan.com/",
-        "image": "https://mehtapaltan.com/paylasim.png",
-        "sameAs": [
-          "https://www.instagram.com/mehtapaltan/",
-          "https://www.facebook.com/mehtap.altan.58",
-          "https://x.com/Mehtap_Altan",
-          "https://www.kitapyurdu.com/yazar/mehtap-altan/168323.html"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://mehtapaltan.com/#site",
-        "name": "Mehtap Altan",
-        "url": "https://mehtapaltan.com/",
-        "inLanguage": "tr",
-        "publisher": { "@id": "https://mehtapaltan.com/#kisi" }
-      }
-    ]
-  }
-  </script>
+  <!-- /paylaşım kartı -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Lora:wght@400&display=swap">
-  <style>
-    :root { --ivory: #fbf7ef; --ink: #2f2a25; --mist: #6f665b; --olive: #565b3a; --rose: #9c5546; --gold: #b08a3e; --line: #e4d9c6; }
-    * { box-sizing: border-box; }
-    html, body { height: 100%; }
-    body {
-      margin: 0; background: var(--ivory); color: var(--ink);
-      font-family: "Lora", Georgia, serif; line-height: 1.7;
-      display: grid; grid-template-rows: 1fr auto; text-align: center;
-    }
-    main { display: grid; place-content: center; padding: 3rem 1.5rem; }
-    .kicker { font-family: "Cormorant Garamond", Garamond, serif; font-style: italic; font-size: 1.3rem; color: var(--rose); margin: 0; }
-    h1 { font-family: "Cormorant Garamond", Garamond, serif; font-weight: 500; color: var(--olive); font-size: clamp(3rem, 11vw, 5.5rem); line-height: 1.05; margin: .25rem 0 0; }
-    .roles { margin: .5rem 0 0; color: var(--mist); }
-    .ornament { display: flex; align-items: center; gap: .9rem; color: var(--gold); width: 12rem; margin: 2rem auto; font-size: .9rem; }
-    .ornament::before, .ornament::after { content: ""; flex: 1; height: 1px; background: currentColor; opacity: .6; }
-    .soon { font-family: "Cormorant Garamond", Garamond, serif; font-size: 1.6rem; margin: 0; }
-    .social { list-style: none; padding: 0; margin: 2rem 0 0; display: flex; justify-content: center; gap: .75rem; }
-    .social a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); border-radius: 50%; color: var(--olive); }
-    .social a:hover { background: var(--olive); border-color: var(--olive); color: var(--ivory); }
-    .social svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-    footer { padding: 1.5rem; }
-    footer a { font-size: .8rem; color: var(--mist); text-decoration: none; }
-    footer a:hover { color: var(--rose); text-decoration: underline; }
-    .credit { margin: .4rem 0 0; font-size: .7rem; color: var(--mist); }
-    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-  <main>
-    <p class="kicker">İmgeler Kraliçesi</p>
-    <h1>Mehtap Altan</h1>
-    <p class="roles">Şair, yazar, yazarlık eğitmeni</p>
-    <p class="ornament" aria-hidden="true">✦</p>
-    <p class="soon">Web sitesi hazırlanıyor. Çok yakında burada.</p>
-    <ul class="social" aria-label="Sosyal medya">
-      <li><a href="https://www.instagram.com/mehtapaltan/" rel="noopener" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a></li>
-      <li><a href="https://www.facebook.com/mehtap.altan.58" rel="noopener" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/></svg></a></li>
-      <li><a href="https://x.com/Mehtap_Altan" rel="noopener" target="_blank" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a></li>
-    </ul>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Mehtap Altan</a>
+    <nav class="site-nav" aria-label="Ana menü">
+      <ul>
+        <li><a href="eserler.html">Eserler</a></li>
+        <li><a href="atolyeler.html">Atölyeler</a></li>
+        <li><a href="projeler.html">Projeler</a></li>
+        <li><a href="biyografi.html">Biyografi</a></li>
+        <li><a href="basin.html">Basında</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="icerik">
+    <section class="showcase" data-showcase aria-roledescription="kayan bant" aria-label="Öne çıkanlar">
+      <div class="slides" aria-live="polite"></div>
+      <div class="showcase-controls">
+        <button type="button" data-prev aria-label="Önceki">‹</button>
+        <button type="button" data-toggle aria-label="Kaydırmayı durdur">❚❚</button>
+        <button type="button" data-next aria-label="Sonraki">›</button>
+        <div class="dots"></div>
+      </div>
+    </section>
+
+    <section class="intro wrap">
+      <p class="slide-label">İmgeler Kraliçesi</p>
+      <h1>Mehtap Altan</h1>
+      <p class="roles">Şair<span>✦</span>Yazar<span>✦</span>Köşe yazarı<span>✦</span>Yazarlık eğitmeni</p>
+      <p class="ornament center" aria-hidden="true">✦</p>
+      <p class="prose">1995'te Beyaz Ağıt ile başlayan yolculuk; şiirden öyküye, denemeden gezi-gözleme, söyleşiden derlemeye ve çocuk kitaplarına uzanan 27 kitapla sürüyor.</p>
+      <p><a class="button ghost" href="biyografi.html">Biyografiyi oku</a></p>
+    </section>
+
+    <section class="wrap" aria-labelledby="kitaplik">
+      <div class="section-head">
+        <h2 id="kitaplik">Kitaplığı</h2>
+        <div class="shelf-nav">
+          <a href="eserler.html">Bütün eserler</a>
+          <button type="button" class="shelf-btn" data-shelf-prev aria-controls="kitap-seridi" aria-label="Önceki kitaplar" disabled>‹</button>
+          <button type="button" class="shelf-btn" data-shelf-next aria-controls="kitap-seridi" aria-label="Sonraki kitaplar">›</button>
+        </div>
+      </div>
+      <ul class="shelf" id="kitap-seridi" data-shelf="0" aria-label="Kitaplar, yana kaydırılabilir"></ul>
+    </section>
+
+    <section class="wrap explore" aria-labelledby="kesfet">
+      <h2 id="kesfet">Kitapların dışında</h2>
+      <p class="ornament" aria-hidden="true">✦</p>
+      <ul class="explore-cards">
+        <li>
+          <a class="explore-card" href="atolyeler.html#calisma-bicimleri">
+            <span class="explore-media"><img src="images/cezaevi-odemis.jpg" alt="" loading="lazy" width="900" height="562"></span>
+            <span class="explore-label">Okullar ve cezaevleri</span>
+            <span class="explore-title">Aydınlatmak, arındırmak</span>
+            <span class="explore-text">Okul programlarında öğrencilerle okur–yazar buluşmaları; cezaevlerinde ve köy okullarında gönüllü edebiyat konferansları.</span>
+          </a>
+        </li>
+        <li>
+          <a class="explore-card" href="projeler.html">
+            <span class="explore-media"><img src="images/galeri/k/sindirgi-koy-evi.jpg" alt="" loading="lazy"></span>
+            <span class="explore-label">Projeler</span>
+            <span class="explore-title">Gezi-gözlem projeleri</span>
+            <span class="explore-text">Sındırgı, İzmir ve Saruhanlı'da yerinde dinlenen hikâyeler kitaplaştı.</span>
+          </a>
+        </li>
+        <li>
+          <a class="explore-card" href="basin.html">
+            <span class="explore-media"><img src="images/basin/k/istiklal-2023-12-27.jpg" alt="" loading="lazy" style="object-position: 50% 0"></span>
+            <span class="explore-label">Basında</span>
+            <span class="explore-title">Söyleşiler ve haberler</span>
+            <span class="explore-text">Hakkında yazılanlar, portre yazıları ve gazete sayfaları.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="tinted" aria-labelledby="atolye-baslik">
+      <div class="wrap split">
+        <div class="arch-frame">
+          <div class="arch"><img src="images/atolyeler/sindirgi/11.jpg" alt="Sındırgı'da bir otağda, kırmızı kilimin üzerinde halka olmuş öğrencilerle Mehtap Altan" loading="lazy"></div>
+        </div>
+        <div class="prose">
+          <p class="slide-label">Atölyeler</p>
+          <h2 id="atolye-baslik">Yazmanın kıyısında buluşmalar</h2>
+          <p class="ornament" aria-hidden="true">✦</p>
+          <p>Akhisar'da başlayan yazarlık eğitmenliği, belediyelerle yürütülen beş Yazarlık Mektebi'yle sürdü. Öğrencilerin yazdıkları kitaplaştı; Saruhanlı Uç Beyi Yazarlık Mektebi 2025'te Türkiye Dil ve Edebiyat Derneği Manisa Şubesi'nin ödülüne değer görüldü. Okullarda okur–yazar buluşmaları da sürüyor.</p>
+          <p class="actions"><a class="button" href="atolyeler.html">Atölyeleri incele</a> <a class="button ghost" href="iletisim.html">Atölye ve proje talebi</a></p>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer>
-    <a href="onizleme/">Önizleme girişi</a>
-    <p class="credit">© 2026 Mehtap Altan · Tasarım: TKat</p>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-name">Mehtap Altan <small>Şair, yazar, yazarlık eğitmeni</small></p>
+      <ul data-social aria-label="Sosyal medya"></ul>
+    </div>
+    <p class="footer-credit">© 2026 Mehtap Altan · Tasarım: TKat</p>
   </footer>
+  <script src="js/main.js" type="module"></script>
 </body>
 </html>

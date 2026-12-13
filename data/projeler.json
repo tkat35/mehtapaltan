@@ -1,0 +1,118 @@
+{
+  "_not": "TASLAK. Gezi-gözlem projeleri, eskiden yeniye. Sındırgı: 2026-12-12'de başlık, tür, dönem ve anlatım yazarın gönderdiği metinle değiştirildi (eski metin yazarın paylaşım metinleriydi); 15 fotoğraf yazardan geldi (2026-12-10). 2026-12-11 (Turan): ızgara tam dolsun diye 13 fotoğraf (kapak + 12 küçük; 12 hem 3 hem 4 sütuna bölünür); 04 ve 08 listeden çıkarıldı, dosyaları klasörde duruyor. Fotoğraf eklenecekse küçük sayısı 12'nin katı olmalı. İzmir ve Saruhanlı (2026-12-12): başlık, tür, dönem, anlatım yazarın açıklama metinlerinden (masaüstü 'Mehtap Altan projeler'); İzmir dönemi 2014 – 2023 (yazar 2026-12-12: yazıma 2014'te başlandı; kitap 2023). Fotoğraf seçimi bende: 13'er (kapak + 12). Saruhanlı kapağı yazarın isteği (PHOTO-2026-12-12-12-23-40); kenarlardan %2 kırpıldı. İzmir görselleri Instagram ekran alıntısı → yalnız fotoğraf alanı kırpıldı, üstten 100 px (sayaç) atıldı. Üç kitap eşleşmesini Turan doğruladı (2026-12-10). 2026-12-12: üç proje tamamlandı, projeler.html'deki taslak notu kaldırıldı. 2026-12-13 (yazar): Sındırgı kapağı final fotoğrafı (16, muhtarlar + kaymakam + başkan), köyler için ağaç karesi (17) eklendi; ızgara 12'de kalsın diye 11 ve 15 listeden çıktı, dosyaları klasörde. 2026-12-13 (Turan): Sındırgı +4 (18–21), İzmir +4 (14–17), Saruhanlı +8 (14–21) — seçim bende; ızgara 16 / 16 / 20 küçük (masaüstünde 4 sütun). İzmir ekran alıntılarında fotoğraf alanı y 476–1560.",
+  "projeler": [
+    {
+      "id": "sindirgi",
+      "ad": "Balıkesir – Sındırgı / Doğal Şehrin Hikâyesi",
+      "tur": "Şehir ve Kültürel Bellek Projesi",
+      "donem": "Aralık 2020 – Haziran 2021",
+      "yer": "Sındırgı, Balıkesir",
+      "yurutme": "Sındırgı Belediyesi",
+      "kitap": { "baslik": "Doğal Şehrin Hikâyesi", "id": "dogal-sehrin-hikayesi", "kapak": "images/kitaplar/dogal-sehrin-hikayesi.jpg" },
+      "anlatim": [
+        "Dönemin Sındırgı Belediye Başkanı Ekrem Yavaş’ın fikir mimarlığında ve Sındırgı Belediyesi öncülüğünde hayata geçirilen proje, ilçenin tarihsel, kültürel ve doğal zenginliklerini edebiyatın imkânlarıyla kayıt altına almak amacıyla gerçekleştirilmiştir.",
+        "Mehtap Altan’ın altı ay süren saha çalışmaları, araştırmaları, köy ziyaretleri ve yöre insanıyla gerçekleştirdiği görüşmeler üzerine şekillenen eser; Sındırgı’nın geleneklerini, sözlü kültürünü, kırsal yaşamını ve insan hikâyelerini edebî bir bütünlük içerisinde okura sunmaktadır.",
+        "Yağcıbedir halılarının ilmeklerinde saklı hikâyelerden Millî Mücadele’nin izlerine, kırsal yaşamın özgün dokusundan bugünün insan manzaralarına uzanan bu kültürel yolculuk, Haziran 2021’de Doğal Şehrin Hikâyesi adlı eserle kalıcı hâle getirilmiştir. Eser, Sındırgı Belediyesi tarafından hazırlatılan özel prestij baskısının yanı sıra AZ Kitap tarafından da yayımlanarak geniş okur kitleleriyle buluşturulmuştur.",
+        "Sındırgı’yı yalnızca coğrafyasıyla değil, insanıyla, yaşanmışlıklarıyla ve köklü kültürel mirasıyla ele alan eser, şehrin hafızasına düşülmüş edebî bir kayıt ve gelecek kuşaklara bırakılmış kültürel bir emanettir."
+      ],
+      "fotograflar": [
+        { "dosya": "sindirgi/16.jpg", "alt": "Projenin final buluşması: Sındırgı köy muhtarları, kaymakam ve belediye başkanıyla Mehtap Altan" },
+        { "dosya": "sindirgi/02.jpg", "alt": "Kitabın tanıtımında, ellerinde Doğal Şehrin Hikâyesi ile köy muhtarları" },
+        { "dosya": "sindirgi/01.jpg", "alt": "Mehtap Altan, köylü kadınlarla \"Sındırgı Hatırası\" yazılı duvar resminin önünde el sallarken" },
+        { "dosya": "sindirgi/03.jpg", "alt": "Mehtap Altan, yaşlı bir köylü kadınla yan yana" },
+        { "dosya": "sindirgi/05.jpg", "alt": "Ormanlık bir yamaçta köy yolunda yürüyen gezi ekibi" },
+        { "dosya": "sindirgi/06.jpg", "alt": "Takkeli, ak sakallı yaşlı bir köylünün yakın portresi" },
+        { "dosya": "sindirgi/07.jpg", "alt": "Ahşap köy evleri arasındaki patikada bastonlu yaşlı bir kadın ve Mehtap Altan" },
+        { "dosya": "sindirgi/09.jpg", "alt": "Köy sofrasında kahvaltı başında Mehtap Altan ve köylüler" },
+        { "dosya": "sindirgi/10.jpg", "alt": "Mehtap Altan, ağılda kucağında bir kuzuyla" },
+        { "dosya": "sindirgi/12.jpg", "alt": "Mavi ahşap kapının önündeki bankta bir köylü kadınla sohbet eden Mehtap Altan" },
+        { "dosya": "sindirgi/13.jpg", "alt": "Yağmurlu bir köy sokağında yeşil şemsiye altında Mehtap Altan ve bir köylü kadın" },
+        { "dosya": "sindirgi/14.jpg", "alt": "Halı tezgâhı başında dokuma yapan köylülerle Mehtap Altan" },
+        { "dosya": "sindirgi/17.jpg", "alt": "Sındırgı'da yeşil bir yamaçta, mavi gökyüzü altında çiçek açmış yalnız bir ağaç" },
+        { "dosya": "sindirgi/18.jpg", "alt": "Sındırgı'da kayalık bir dağın eteğindeki çayırda Mehtap Altan" },
+        { "dosya": "sindirgi/19.jpg", "alt": "Taş evler arasındaki parke taşlı sokakta bir gençle sohbet eden Mehtap Altan" },
+        { "dosya": "sindirgi/20.jpg", "alt": "Arnavut kaldırımlı bir köy yolunda Mehtap Altan" },
+        { "dosya": "sindirgi/21.jpg", "alt": "Taş bir çeşmenin oluğuna elini uzatan Mehtap Altan" }
+      ]
+    },
+    {
+      "id": "izmir",
+      "ad": "İzmir – Antik Duvak Smyrna",
+      "tur": "Bağımsız Şehir ve Kültürel Bellek Projesi",
+      "donem": "2014 – 2023",
+      "yer": "İzmir",
+      "yurutme": "Mehtap Altan",
+      "kitap": { "baslik": "Antik Duvak / Smyrna", "id": "antik-duvak", "kapak": "images/kitaplar/antik-duvak.jpg" },
+      "anlatim": [
+        "Yaklaşık dokuz yıllık bir saha çalışmasının, araştırmanın ve edebî emeğin ürünü olan Antik Duvak Smyrna, İzmir’in denize nazır yüzünden ziyade kırsal coğrafyasına, köylerine, ilçelerine ve keşfedilmeyi bekleyen kültürel zenginliklerine odaklanan özgün bir şehir kitabıdır.",
+        "Tire’den Bergama’ya, Barbaros’tan Bademler’e, Kınık’tan Kiraz’a uzanan bu edebî yolculukta şehrin tarihsel ve manevi dokusu, sözlü kültürü, insan hikâyeleri ve gündelik yaşamın içinde saklı değerleri kaleme alınmıştır.",
+        "Herhangi bir belediye desteği alınmaksızın, Mehtap Altan’ın tamamen kişisel girişimi ve imkânlarıyla hayata geçirilen proje, 2023 yılında AZ Kitap tarafından yayımlanarak okurla buluşmuştur.",
+        "Antik Duvak Smyrna, bir gezi kitabı olmanın ötesinde, İzmir’in gölgede kalmış yüzüne tutulan edebî bir ayna, şehrin kültürel belleğine düşülmüş bir kayıt ve gelecek kuşaklara bırakılmış bir emanettir."
+      ],
+      "fotograflar": [
+        { "dosya": "izmir/01.jpg", "alt": "Bergama'da antik tiyatronun yamacında, korkuluğa yaslanmış Mehtap Altan" },
+        { "dosya": "izmir/02.jpg", "alt": "Urla Barbaros Köyü'nde korkulukların arasında sarı elbiseli Mehtap Altan" },
+        { "dosya": "izmir/03.jpg", "alt": "Kınık'ta, desenli karo zeminli bir evde bastonlu yaşlı bir kadınla sohbet eden Mehtap Altan" },
+        { "dosya": "izmir/04.jpg", "alt": "Kadifekale'de taş kemerin altında duran Mehtap Altan" },
+        { "dosya": "izmir/05.jpg", "alt": "Kadifekale'de ağaç altında renkli kilim dokuyan bir kadın ve onu izleyen Mehtap Altan" },
+        { "dosya": "izmir/06.jpg", "alt": "Bayındır'da mavi kapılı eski bir evin merdiveni önünde sohbet eden kadınlar" },
+        { "dosya": "izmir/07.jpg", "alt": "Bayındır'da pencereden aşağı gülümseyerek bakan başörtülü iki yaşlı kadın" },
+        { "dosya": "izmir/08.jpg", "alt": "Bayındır Kent Müzesi'nin taş girişinde Mehtap Altan" },
+        { "dosya": "izmir/09.jpg", "alt": "Büyük avizeli, şadırvanlı tarihî bir salonda Mehtap Altan" },
+        { "dosya": "izmir/10.jpg", "alt": "Bergama'da oymalı beyaz bir kapının eşiğinde oturan Mehtap Altan" },
+        { "dosya": "izmir/11.jpg", "alt": "Renkli cepheli tarihî evler arasında Arnavut kaldırımlı dar bir sokak" },
+        { "dosya": "izmir/12.jpg", "alt": "Kınık'ta yıkık kerpiç bir evin önünde duran iki kişi" },
+        { "dosya": "izmir/13.jpg", "alt": "Urla'da süslü mavi kapının önünde sarı elbiseli Mehtap Altan" },
+        { "dosya": "izmir/14.jpg", "alt": "Kadifekale'de iplere asılmış renkli kilimlerin önünde Mehtap Altan ve bir kadın" },
+        { "dosya": "izmir/15.jpg", "alt": "Bayındır'da tarihî bir caminin revaklı girişinde Mehtap Altan" },
+        { "dosya": "izmir/16.jpg", "alt": "Bayındır'da bir avluda, sandalyede oturan bastonlu yaşlı bir kadınla Mehtap Altan" },
+        { "dosya": "izmir/17.jpg", "alt": "Beyaz badanalı evlerin önünde, taş basamakta bir köylü kadınla sohbet eden Mehtap Altan" }
+      ]
+    },
+    {
+      "id": "saruhanli",
+      "ad": "Manisa – Üzümün Başkenti Saruhanlı’nın Gizemli Öyküsü",
+      "tur": "Şehir ve Kültürel Bellek Projesi",
+      "donem": "Mayıs 2025 – Kasım 2025",
+      "yer": "Saruhanlı, Manisa",
+      "yurutme": "Saruhanlı Belediyesi",
+      "kitap": { "baslik": "Saruhanlı'nın Gizemli Öyküsü", "id": "saruhanlinin-gizemli-oykusu", "kapak": "images/kitaplar/saruhanlinin-gizemli-oykusu.jpg" },
+      "anlatim": [
+        "Saruhanlı Belediye Başkanı Ekrem Cıllı’nın öncülüğünde ve Saruhanlı Belediyesi desteğiyle hayata geçirilen proje, ilçenin tarihsel, kültürel ve toplumsal hafızasını edebiyatın imkânlarıyla kayıt altına almak amacıyla gerçekleştirilmiştir.",
+        "Mehtap Altan’ın mahalle mahalle, sokak sokak gerçekleştirdiği saha çalışmaları, yöre insanıyla yaptığı görüşmeler, araştırmaları ve gözlemleri üzerine şekillenen eser; Saruhanlı’nın tarihî zenginliklerini, sözlü kültürünü, geleneklerini, bereketli topraklarını ve bu topraklarda kök salmış insan hikâyelerini edebî bir bütünlük içinde okura sunmaktadır.",
+        "Üzüm bağlarından köy meydanlarına, geçmişin izlerinden bugünün yaşamına uzanan bu kültürel yolculuk, 2025 yılında Üzümün Başkenti Saruhanlı’nın Gizemli Öyküsü adlı eserle kalıcı hâle getirilmiştir. Eser, Saruhanlı Belediyesi tarafından hazırlatılan özel prestij baskısının yanı sıra AZ Kitap tarafından da yayımlanarak geniş okur kitleleriyle buluşturulmuştur.",
+        "Bir şehrin yalnızca coğrafyasıyla değil, insanıyla, hatıralarıyla ve yaşanmışlıklarıyla var olduğu düşüncesinden hareketle kaleme alınan eser, Saruhanlı’nın kültürel kimliğine ve gelecek kuşaklara aktarılacak şehir hafızasına edebî bir katkı niteliğindedir."
+      ],
+      "fotograflar": [
+        { "dosya": "saruhanli/01.jpg", "alt": "Köy yolunda yöresel giysili kadınlar ve çocuklarla yürüyen Mehtap Altan" },
+        { "dosya": "saruhanli/02.jpg", "alt": "Bağlar ve tarlalarla kaplı Saruhanlı ovasına tepeden bakan Mehtap Altan" },
+        { "dosya": "saruhanli/03.jpg", "alt": "Kurumaya serilmiş kırmızı biberlerle dolu tarlada Mehtap Altan" },
+        { "dosya": "saruhanli/04.jpg", "alt": "Asmanın yaprakları arasında üzüm salkımı tutan Mehtap Altan" },
+        { "dosya": "saruhanli/05.jpg", "alt": "Yöresel giysili kadınlar ellerinde üzüm sepetleriyle Mehtap Altan'ın yanında" },
+        { "dosya": "saruhanli/06.jpg", "alt": "Mehtap Altan, yaşlı bir köylü kadınla yanak yanağa" },
+        { "dosya": "saruhanli/07.jpg", "alt": "Bir avluda yan yana oturan köylülerle sohbet eden Mehtap Altan" },
+        { "dosya": "saruhanli/08.jpg", "alt": "Taş üzerine kazınmış antik Yunanca yazıt" },
+        { "dosya": "saruhanli/09.jpg", "alt": "Dere üzerindeki tarihî taş köprüye bakan Mehtap Altan" },
+        { "dosya": "saruhanli/10.jpg", "alt": "Kınalı elini gösterip gülümseyen Mehtap Altan" },
+        { "dosya": "saruhanli/11.jpg", "alt": "Yaşlı bir kadın, karşısında diz çökmüş Mehtap Altan'ın yüzünü elleriyle tutuyor" },
+        { "dosya": "saruhanli/12.jpg", "alt": "Renkli başörtülü yaşlı bir kadın kahve fincanından içerken" },
+        { "dosya": "saruhanli/13.jpg", "alt": "Duvara saplanmış eski bir top mermisine dokunan Mehtap Altan" },
+        { "dosya": "saruhanli/14.jpg", "alt": "Bağda üzüm salkımı tutan Mehtap Altan ve bağcı kadınlar" },
+        { "dosya": "saruhanli/15.jpg", "alt": "Üzüm sergisinin başında yaşlı bir köylüyle konuşan Mehtap Altan" },
+        { "dosya": "saruhanli/16.jpg", "alt": "Tren yolu boyunca yürüyen Mehtap Altan ve gezi ekibi" },
+        { "dosya": "saruhanli/17.jpg", "alt": "Turuncu bir traktörün başında köylülerle sohbet eden Mehtap Altan" },
+        { "dosya": "saruhanli/18.jpg", "alt": "Elinde Saruhanlı'nın Gizemli Öyküsü kitabıyla yaşlı bir kadın ve Mehtap Altan" },
+        { "dosya": "saruhanli/19.jpg", "alt": "Demir parmaklıklı kemerli penceresiyle tarihî bir taş yapı" },
+        { "dosya": "saruhanli/20.jpg", "alt": "Taş bir evin önünde bir köylü kadınla aynı yöne işaret eden Mehtap Altan" },
+        { "dosya": "saruhanli/21.jpg", "alt": "Bir köylüyle eski bir ağaç gövdesini inceleyen Mehtap Altan" }
+      ],
+      "videolar": [
+        { "dosya": "video/saruhanli-bag.mp4", "kapak": "video/saruhanli-bag.jpg", "baslik": "Bağlarda ve üzüm sergilerinde" },
+        { "dosya": "video/saruhanli-domates-sessiz.mp4", "kapak": "video/saruhanli-domates.jpg", "baslik": "Domates kurutma tarlasında" },
+        { "dosya": "video/saruhanli-uzum.mp4", "kapak": "video/saruhanli-uzum.jpg", "baslik": "Üzüm hasadında" },
+        { "dosya": "video/saruhanli-yaprak.mp4", "kapak": "video/saruhanli-yaprak.jpg", "baslik": "Asma yaprağı tezgâhında" },
+        { "dosya": "video/saruhanli-koy.mp4", "kapak": "video/saruhanli-koy.jpg", "baslik": "Köy kadınlarıyla" }
+      ]
+    }
+  ]
+}

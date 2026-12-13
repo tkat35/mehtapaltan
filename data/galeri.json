@@ -1,0 +1,29 @@
+{
+  "_not": "Biyografi › Fotoğraflar. Izgara kare küçüklerle (images/galeri/k/, kısa kenar 640 px); tıklanınca tam boy açılır (uzun kenar en çok 1400 px). Sayı 2, 3 ve 4 sütuna tam bölünsün: 12, 24, 36. 2026-12-13 (yazarın isteği): eski 12 fotoğraf kaldırıldı, yerine masaüstü 'Mehtap Altan - genel' klasöründen 24 fotoğraf (g01–g24; seçim bende). Yer/etkinlik adı bilinmeyenlerde alt yazı genel tutuldu, uydurulmadı. g11 ve g23'te köşe simgesi için alttan %9 kırpıldı. Eski dosyalar (portre.jpg vb.) klasörde duruyor; portre.jpg Biyografi kemerinde, sindirgi-koy-evi ana sayfa Projeler kartında kullanılıyor. Kaynak dosya adları: g01 '12-40-07 3', g02 '12-40-09 10', g03 '12-40-09 15', g04 '12-40-10 12', g05 '12-40-09 2', g06 '12-40-09 27', g07 '12-40-09 6', g08 '12-40-09 19', g09 '12-40-09 16', g10 '12-40-09 5', g11 '12-40-09 8', g12 '12-40-09 21', g13 '12-40-10 2', g14 '12-40-09 24', g15 '12-40-10 27', g16 '12-40-10 11', g17 '12-40-10 17', g18 '12-40-09 20', g19 '12-40-10 28', g20 '12-40-10 34', g21 '12-40-10 32', g22 '12-40-10 8', g23 '12-40-09 7', g24 'WhatsApp Image 2026-12-13 at 13.01.00' (hepsi PHOTO-2026-12-13-… önekli). 2026-12-13 (Turan): g21'deki kişi Nurullah Genç → başlık 'Nurullah Genç ile', galerinin başına alındı.",
+  "galeri": [
+    { "gorsel": "images/galeri/g21.jpg", "alt": "Mehtap Altan ve Nurullah Genç, Nurullah Genç'in elindeki fotoğraf makinesinin ekranına birlikte bakarken", "baslik": "Nurullah Genç ile" },
+    { "gorsel": "images/galeri/g01.jpg", "alt": "Mehtap Altan bir salonda, dinleyicilerin arasında konuşmacıyı dinlerken", "baslik": "Bir söyleşiyi dinlerken" },
+    { "gorsel": "images/galeri/g02.jpg", "alt": "Mehtap Altan, ellerinde kitabıyla küçük kız öğrencilerle", "baslik": "Küçük okurlarla" },
+    { "gorsel": "images/galeri/g03.jpg", "alt": "Mehtap Altan, köy meydanında yaşlı bir kadınla el ele", "baslik": "Bir köy ziyaretinde" },
+    { "gorsel": "images/galeri/g04.jpg", "alt": "Mehtap Altan bir kitap fuarında, kitaplarla dolu masada imza verirken", "baslik": "Kitap fuarında imza" },
+    { "gorsel": "images/galeri/g05.jpg", "alt": "Mehtap Altan elinde mikrofonla, salonu dolduran öğrencilerin arasında", "baslik": "Öğrencilerle söyleşi" },
+    { "gorsel": "images/galeri/g06.jpg", "alt": "Mehtap Altan, elinde Mistik Fısıltılar kitabı olan iki genç kızla", "baslik": "Mistik Fısıltılar okurlarıyla" },
+    { "gorsel": "images/galeri/g07.jpg", "alt": "Mehtap Altan yeşil bir yamacın önünde, kayalık bir tepenin eteğinde otururken", "baslik": "Yol üstünde bir mola" },
+    { "gorsel": "images/galeri/g08.jpg", "alt": "Mehtap Altan bir salonda kürsüde konuşurken", "baslik": "Kürsüde" },
+    { "gorsel": "images/galeri/g09.jpg", "alt": "Mehtap Altan, ellerinde kitabıyla üç genç kızla bir imza gününde", "baslik": "Bir imza gününde genç okurlarla" },
+    { "gorsel": "images/galeri/g10.jpg", "alt": "Mehtap Altan sobalı bir köy odasında yaşlı köylülerle sohbet ederken", "baslik": "Köylülerle sohbet" },
+    { "gorsel": "images/galeri/g11.jpg", "alt": "Mehtap Altan, mikrofonla konuşan bir kız öğrencinin yanında", "baslik": "Bir öğrenciyle söyleşi" },
+    { "gorsel": "images/galeri/g12.jpg", "alt": "Mehtap Altan TRT binasının girişinde", "baslik": "TRT'de", "odak": "75% 50%" },
+    { "gorsel": "images/galeri/g13.jpg", "alt": "Ellerinde Mehtap Altan'ın kitaplarıyla dört küçük çocuk", "baslik": "Kitaplarıyla küçük okurlar" },
+    { "gorsel": "images/galeri/g14.jpg", "alt": "Mehtap Altan bir panelde elinde mikrofonla konuşurken", "baslik": "Bir panelde" },
+    { "gorsel": "images/galeri/g15.jpg", "alt": "Mehtap Altan, beyaz yazmalı yaşlı bir köylü kadına sarılırken", "baslik": "Anadolu'da bir köyde" },
+    { "gorsel": "images/galeri/g16.jpg", "alt": "Mehtap Altan bir okul kütüphanesinde öğrencilerle", "baslik": "Okul kütüphanesinde" },
+    { "gorsel": "images/galeri/g17.jpg", "alt": "Mehtap Altan, arkasında krater gölü olan bir kayanın üstünde", "baslik": "Gezi notlarından" },
+    { "gorsel": "images/galeri/g18.jpg", "alt": "Mehtap Altan, sahnenin kenarında bir kız öğrenciyle yan yana otururken", "baslik": "Bir öğrenciyle sahnede" },
+    { "gorsel": "images/galeri/g19.jpg", "alt": "Mehtap Altan Kars'ta, Kars Evleri tabelalı bir kapının önünde iki kişiyle", "baslik": "Kars'ta" },
+    { "gorsel": "images/galeri/g20.jpg", "alt": "Mehtap Altan, bir sınıfta kalabalık bir öğrenci grubunun ortasında", "baslik": "Öğrencilerle" },
+    { "gorsel": "images/galeri/g22.jpg", "alt": "Mehtap Altan, gülümseyen küçük bir kız öğrenciyle", "baslik": "Küçük bir okurla" },
+    { "gorsel": "images/galeri/g23.jpg", "alt": "Mehtap Altan elinde çiçek buketiyle", "baslik": "Bir buluşmanın ardından" },
+    { "gorsel": "images/galeri/g24.jpg", "alt": "Mehtap Altan kırmızı elbisesiyle, elinde mikrofon ve kitapla konuşurken", "baslik": "Bir söyleşiden" }
+  ]
+}

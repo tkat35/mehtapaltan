@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim · Mehtap Altan</title>
+  <meta name="description" content="Mehtap Altan ile iletişim; atölye, söyleşi ve okuma günü talepleri.">
+  <!-- paylaşım kartı -->
+  <link rel="canonical" href="https://mehtapaltan.com/iletisim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mehtap Altan">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="İletişim · Mehtap Altan">
+  <meta property="og:description" content="Mehtap Altan ile iletişim; atölye, söyleşi ve okuma günü talepleri.">
+  <meta property="og:url" content="https://mehtapaltan.com/iletisim.html">
+  <meta property="og:image" content="https://mehtapaltan.com/paylasim.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mehtap Altan: şair, yazar, yazarlık eğitmeni">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /paylaşım kartı -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Mehtap Altan</a>
+    <nav class="site-nav" aria-label="Ana menü">
+      <ul>
+        <li><a href="eserler.html">Eserler</a></li>
+        <li><a href="atolyeler.html">Atölyeler</a></li>
+        <li><a href="projeler.html">Projeler</a></li>
+        <li><a href="biyografi.html">Biyografi</a></li>
+        <li><a href="basin.html">Basında</a></li>
+        <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="icerik">
+    <div class="page-head">
+      <h1>İletişim</h1>
+      <p class="ornament" aria-hidden="true">✦</p>
+      <p class="lede">Atölye, proje, söyleşi ve okuma günü talepleriniz ya da kitaplar üzerine yazmak istedikleriniz için aşağıdaki formu doldurun.</p>
+    </div>
+    <div class="wrap contact">
+      <form class="contact-form" id="form" data-contact-form novalidate>
+        <div class="field">
+          <label for="ad">Adınız soyadınız</label>
+          <input id="ad" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="eposta">E-posta adresiniz</label>
+          <input id="eposta" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="konu">Konu</label>
+          <select id="konu" name="konu">
+            <option value="atolye">Atölye talebi</option>
+            <option value="proje">Proje teklifi (belediye, kurum)</option>
+            <option value="soylesi">Söyleşi ya da okuma günü</option>
+            <option value="kitaplar">Kitaplar üzerine</option>
+            <option value="diger">Diğer</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="kurum">Kurum <span class="optional">(isteğe bağlı)</span></label>
+          <input id="kurum" name="kurum" type="text" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="mesaj">Mesajınız</label>
+          <textarea id="mesaj" name="message" rows="7" required></textarea>
+        </div>
+        <!-- Spam tuzağı: insanlar görmez, botlar doldurur -->
+        <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="privacy">Formda yazdığınız ad, e-posta ve mesaj yalnız size yanıt vermek için kullanılır, başka bir amaçla paylaşılmaz.</p>
+        <button class="button" type="submit">Gönder</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div>
+      <h2 class="side-title">Sosyal medyada</h2>
+      <ul class="contact-list">
+        <li><span>Instagram</span><a href="https://www.instagram.com/mehtapaltan/" rel="noopener" target="_blank">@mehtapaltan</a></li>
+        <li><span>Facebook</span><a href="https://www.facebook.com/mehtap.altan.58" rel="noopener" target="_blank">Mehtap Altan</a></li>
+        <li><span>X</span><a href="https://x.com/Mehtap_Altan" rel="noopener" target="_blank">@Mehtap_Altan</a></li>
+      </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-name">Mehtap Altan <small>Şair, yazar, yazarlık eğitmeni</small></p>
+      <ul data-social aria-label="Sosyal medya"></ul>
+    </div>
+    <p class="footer-credit">© 2026 Mehtap Altan · Tasarım: TKat</p>
+  </footer>
+  <script src="js/main.js" type="module"></script>
+</body>
+</html>
