@@ -1,5 +1,5 @@
 {
-  "_not": "Yazarlık mektepleri, eskiden yeniye. Metinler yazarın sosyal medya paylaşımlarından (yazım ve sıra düzeltmesi). Tarih kaynakları: knowledge/projeler/yazar-sitesi/atolyeler-kaynak.md. 2026-12-12: Akhisar, Sındırgı, Soma, Şehzadeler ve Saruhanlı metinleri yazarın gönderdiği resmî metinle değiştirildi (eski günlük notları git geçmişinde); dönemler de yazarın metninden. Haberler data/basin.json'daki atolye alanından gelir. Adların başındaki il öneki yazarın isteği (12.12).",
+  "_not": "Yazarlık mektepleri, eskiden yeniye. Metinler yazarın sosyal medya paylaşımlarından (yazım ve sıra düzeltmesi). Tarih kaynakları: knowledge/projeler/yazar-sitesi/atolyeler-kaynak.md. 2026-12-12: Akhisar, Sındırgı, Soma, Şehzadeler ve Saruhanlı metinleri yazarın gönderdiği resmî metinle değiştirildi (eski günlük notları git geçmişinde); dönemler de yazarın metninden. Haberler data/basin.json'daki atolye alanından gelir. Adların başındaki il öneki yazarın isteği (12.12). 2026-12-14 (Turan): Soma 14 ve 15 (Masaüstü 'Soma 1/2'), Saruhanlı 14 (Masaüstü 'Saruhanlı Atölye'; altta Instagram şeridi ve ses simgesi kırpıldı) eklendi; ızgara 12'de kalsın diye Soma 11 ve 13, Saruhanlı 13 listeden çıktı, dosyaları klasörde. Sayfada mektepler yeniden eskiye (main.js).",
   "mektepler": [
     {
       "id": "akhisar",
@@ -99,9 +99,9 @@
         { "dosya": "soma/08.jpg", "alt": "Kitap tanıtımında öğrencilere belgeleri verilirken" },
         { "dosya": "soma/09.jpg", "alt": "Öğrenciler ve konuklar, kilimlerle süslü atölye odasında toplu fotoğrafta" },
         { "dosya": "soma/10.jpg", "alt": "Atölye odasında metinlerini okuyan öğrenciler" },
-        { "dosya": "soma/11.jpg", "alt": "Bir buluşmada konuklar ve öğrenciler salonda oturmuş dinlerken" },
+        { "dosya": "soma/14.jpg", "alt": "Mehtap Altan, ağaçlı bir parkta öğrencileriyle yan yana" },
         { "dosya": "soma/12.jpg", "alt": "Öğrenciler ve Mehtap Altan, taş döşeli tarihî bir avluda" },
-        { "dosya": "soma/13.jpg", "alt": "Öğrencilerin tiyatro oyunundan bir sahne" }
+        { "dosya": "soma/15.jpg", "alt": "Mehtap Altan bir öğrencisine sarılırken, el sanatları atölyelerinin bulunduğu tarihî bir avluda" }
       ]
     },
     {
@@ -186,7 +186,7 @@
         { "dosya": "saruhanli/10.jpg", "alt": "Pembe duvarlı atölye odasında kilimlerin üzerinde yazan öğrenciler" },
         { "dosya": "saruhanli/11.jpg", "alt": "Öğrenciler ve Mehtap Altan, Saruhanlı İlçe Millî Eğitim Müdürlüğü önünde" },
         { "dosya": "saruhanli/12.jpg", "alt": "Köy sokağında öğrenciler bir köylüyle röportaj yaparken" },
-        { "dosya": "saruhanli/13.jpg", "alt": "Açılış buluşmasında geniş salonda masaların çevresinde öğrenciler ve konuklar" }
+        { "dosya": "saruhanli/14.jpg", "alt": "Mehtap Altan ve iki öğrencisi, pembe duvarlı atölye odasında kilimlerin üzerinde oturmuş dinlerken" }
       ],
       "videolar": [
         { "dosya": "video/saruhanli-odul.mp4", "kapak": "video/saruhanli-odul.jpg", "baslik": "Ödül töreni: Mehtap Altan ve öğrencileri, Türkiye Dil ve Edebiyat Derneği Manisa Şubesi 2025 Kültür, Sanat ve Edebiyat Ödülü" }
