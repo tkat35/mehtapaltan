@@ -284,7 +284,7 @@ function videoBlock(videos) {
   ]);
 }
 
-/* Atölyeler sayfası: yazarlık mektepleri (data/atolyeler.json), eskiden yeniye.
+/* Atölyeler sayfası: yazarlık mektepleri (data/atolyeler.json), yeniden eskiye (Turan, 2026-12-14; json eskiden yeniye tutulur).
    Her mektepte kapak + küçük fotoğraflar; tıklanınca büyük görüntüleyici açılır. */
 const WORKSHOP_IMAGES = "images/atolyeler/";
 
@@ -296,7 +296,7 @@ async function initWorkshops() {
   const index = document.querySelector("[data-school-index]");
   const lightbox = initLightbox();
 
-  for (const school of mektepler) {
+  for (const school of [...mektepler].reverse()) {
     index?.append(el("li", {}, el("a", { href: `#${school.id}` }, [
       el("span", { class: "when" }, [school.donem, school.vurgu ? el("span", { class: "badge", text: school.vurgu }) : null]),
       el("span", { text: school.ad }),
@@ -556,7 +556,7 @@ async function initPress() {
   }
 }
 
-/* Projeler sayfası: gezi-gözlem projeleri (data/projeler.json), eskiden yeniye.
+/* Projeler sayfası: gezi-gözlem projeleri (data/projeler.json), yeniden eskiye (Turan, 2026-12-14; json eskiden yeniye tutulur).
    Anlatım ya da fotoğraf henüz yoksa yerine "eklenecek" notu görünür.
    Fotoğraflar images/projeler/<id>/, küçükleri images/projeler/<id>/k/ (atölyelerdeki düzen). */
 const PROJECT_IMAGES = "images/projeler/";
@@ -569,7 +569,7 @@ async function initProjects() {
   const index = document.querySelector("[data-project-index]");
   const lightbox = document.querySelector(".lightbox") ? initLightbox() : null;
 
-  for (const project of projeler) {
+  for (const project of [...projeler].reverse()) {
     index?.append(el("li", {}, el("a", { href: `#${project.id}` }, [
       el("span", { class: "when", text: project.tur }),
       el("span", { text: project.ad }),
@@ -829,13 +829,13 @@ const NAV_MENUS = {
   "atolyeler.html": [
     ["Atölye talebi", "atolyeler.html#talep"], ["Çalışma biçimleri", "atolyeler.html#calisma-bicimleri"],
     { baslik: "Yazarlık mektepleri" },
-    ["Akhisar Şeyh İsa", "atolyeler.html#akhisar"], ["Sındırgı Makbule Efe", "atolyeler.html#sindirgi"],
-    ["Soma Zeher Ali", "atolyeler.html#soma"], ["Şehzadeler Saruhan Bey", "atolyeler.html#sehzadeler"],
-    ["Saruhanlı Uç Beyi", "atolyeler.html#saruhanli"],
+    ["Saruhanlı Uç Beyi", "atolyeler.html#saruhanli"], ["Şehzadeler Saruhan Bey", "atolyeler.html#sehzadeler"],
+    ["Soma Zeher Ali", "atolyeler.html#soma"], ["Sındırgı Makbule Efe", "atolyeler.html#sindirgi"],
+    ["Akhisar Şeyh İsa", "atolyeler.html#akhisar"],
   ],
   "projeler.html": [
-    ["Sındırgı / Doğal Şehrin Hikâyesi", "projeler.html#sindirgi"], ["İzmir / Antik Duvak Smyrna", "projeler.html#izmir"],
-    ["Saruhanlı’nın Gizemli Öyküsü", "projeler.html#saruhanli"],
+    ["Saruhanlı’nın Gizemli Öyküsü", "projeler.html#saruhanli"], ["İzmir / Antik Duvak Smyrna", "projeler.html#izmir"],
+    ["Sındırgı / Doğal Şehrin Hikâyesi", "projeler.html#sindirgi"],
   ],
   "biyografi.html": [
     ["Biyografi", "biyografi.html"], ["Edebî yolculuğum", "biyografi.html#yolculuk"], ["Fotoğraflar", "biyografi.html#fotograflar"],
