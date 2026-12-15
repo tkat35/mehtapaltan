@@ -35,6 +35,57 @@ function el(tag, attrs = {}, children = []) {
   return node;
 }
 
+/* Türkçe heceleme: uzun sözcüklere hece sınırlarında görünmez yumuşak tire (U+00AD) koyar.
+   Tarayıcı sözcüğü yalnız satır sonuna sığmazsa ve yalnız bu noktalardan böler ("Afyon-karahisar" gibi);
+   rastgele harften kesmez. Kural: ünlüden önceki ünsüz yeni heceyi başlatır; yan yana iki ünlü ayrılır.
+   Satır başında/sonunda tek harf kalmasın diye ilk ve son iki harfte bölünmez. */
+const VOWELS = "aeıioöuüâîûAEIİOÖUÜÂÎÛ";
+const isVowel = (ch) => VOWELS.includes(ch);
+const SOFT_HYPHEN = String.fromCharCode(0xad);
+function hyphenateWord(word) {
+  if (word.length < 7) return word;
+  let out = word[0];
+  let seenVowel = isVowel(word[0]);
+  for (let i = 1; i < word.length; i++) {
+    const ch = word[i];
+    const next = word[i + 1];
+    // ünsüz + ünlü yeni hece başlatır (öncesinde en az bir ünlü olmalı: "Trabzon" T-r'den bölünmez)
+    const startsSyllable = seenVowel && !isVowel(ch) && next !== undefined && isVowel(next);
+    const vowelPair = isVowel(ch) && isVowel(word[i - 1]);
+    if ((startsSyllable || vowelPair) && i >= 2 && word.length - i >= 2) out += SOFT_HYPHEN;
+    out += ch;
+    if (isVowel(ch)) seenVowel = true;
+  }
+  return out;
+}
+const LETTERS = /[A-Za-zÇĞİÖŞÜÂÎÛçğıöşüâîû]+/g;
+
+/* Yalnız kutuya sığmayan sözcükler hecelenir; sığan sözcük hiç bölünmez ("Tünelleri" bütün kalır).
+   Ölçüm yazının kendi yazı tipiyle yapılır; ekran boyu değişince yeniden hesaplanır. */
+const fitNodes = new Map();
+const measureCtx = document.createElement("canvas").getContext("2d");
+function fitText(node, text) {
+  fitNodes.set(node, text);
+  const style = getComputedStyle(node);
+  measureCtx.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+  const max = node.clientWidth * 0.98;
+  node.textContent = !max ? text : text.replace(/\S+/g, (token) =>
+    measureCtx.measureText(token).width > max ? token.replace(LETTERS, hyphenateWord) : token);
+}
+function refitAll() {
+  for (const [node, text] of fitNodes) {
+    if (node.isConnected) fitText(node, text);
+    else fitNodes.delete(node);
+  }
+}
+let refitTimer;
+window.addEventListener("resize", () => { clearTimeout(refitTimer); refitTimer = setTimeout(refitAll, 150); });
+document.fonts?.ready.then(refitAll);
+/* Liste sayfaya eklendikten sonra çağrılır: [data-fit] ögelerini sığdırır. */
+function fitWithin(root) {
+  for (const node of root.querySelectorAll("[data-fit]")) fitText(node, node.dataset.fit);
+}
+
 function coverOf(work, alt) {
   return work.kapak
     ? el("img", { src: work.kapak, alt: alt ?? `${work.baslik} kitabının kapağı`, loading: "lazy" })
@@ -127,11 +178,12 @@ async function initShelf() {
     list.append(
       el("li", { class: "book" }, el("a", { href: `eserler.html#${work.id}` }, [
         coverOf(work),
-        el("h3", { text: work.baslik }),
+        el("h3", { text: work.baslik, "data-fit": work.baslik }),
         el("p", { text: [GENRES[work.tur], work.yil].filter(Boolean).join(", ") }),
       ]))
     );
   }
+  fitWithin(list);
   initShelfScroll(list);
 }
 
@@ -177,7 +229,7 @@ function renderWorks(works, list, genre) {
       ? el("div", { class: "series-box" }, [
           el("p", { class: "series-label", text: seriesLabel }),
           el("ul", { class: "series", "aria-label": seriesLabel }, work.seri.map((b) =>
-            el("li", {}, [el("img", { src: b.kapak, alt: "", loading: "lazy" }), el("span", { text: b.baslik })])
+            el("li", {}, [el("img", { src: b.kapak, alt: "", loading: "lazy" }), el("span", { text: b.baslik, "data-fit": b.baslik })])
           )),
           // Çeviri kaydı gibi kaynaklı not (eserler.json → seri_not; yazarın gönderdiği metin)
           work.seri_not ? el("div", { class: "series-note" }, [
@@ -206,7 +258,7 @@ function renderWorks(works, list, genre) {
       el("li", { class: "work", id: work.id }, [
         coverOf(work),
         el("div", {}, [
-          el("h3", { text: work.baslik }),
+          el("h3", { text: work.baslik, "data-fit": work.baslik }),
           meta,
           work.aciklama ? el("p", { class: "work-desc", text: work.aciklama }) : null,
           series,
@@ -215,6 +267,7 @@ function renderWorks(works, list, genre) {
       ])
     );
   }
+  fitWithin(list);
 }
 
 async function initWorks() {
@@ -674,7 +727,8 @@ function initLightbox() {
 const ICONS = {
   instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/>',
   facebook: '<path fill="currentColor" stroke="none" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/>',
-  x: '<path d="M4 4l16 16M20 4L4 20"/>',
+  // X (Twitter) logosu: düz çarpı gibi görünmesin diye gerçek logonun biçimi (yazarın isteği, 2026-12-15)
+  x: '<path fill="currentColor" stroke="none" transform="translate(4 4) scale(.667)" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.59-6.64 7.59H.47l8.6-9.83L0 1.15h7.6l5.24 6.93zM17.61 20.64h2.04L6.49 3.24H4.3z"/>',
 };
 
 function socialIcon(name) {
