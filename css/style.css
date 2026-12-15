@@ -670,6 +670,7 @@ main > div.wrap:last-child { padding-bottom: clamp(3rem, 8vw, 5.5rem); }
 .contact-list { list-style: none; padding: 0; margin: 0; max-width: var(--measure); }
 .contact-list li { display: grid; grid-template-columns: 7.5rem 1fr; padding: 1.1rem 0; border-top: 1px solid var(--line); }
 .contact-list span:first-child { color: var(--mist); }
+.contact-list .x-logo { width: .9em; height: .9em; vertical-align: -.08em; }
 
 /* Alt bölüm */
 .site-footer { background: var(--olive); color: #efe8da; }
