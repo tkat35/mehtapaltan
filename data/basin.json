@@ -2,6 +2,14 @@
   "_not": "Basında: yazar hakkında çıkan haber, söyleşi ve portre yazıları; Biyografi sayfasında yeniden eskiye (main.js). Kaynak: yazarın 2026-12-11'de ilettiği basın arşivi listesi + iki gazete kupürü (Masaüstü/Mehtap Altan basın). Her bağlantı 2026-12-11'de açılıp tarih ve başlık sayfadan alındı. kupur: images/basin/ altındaki dosya (küçüğü images/basin/k/). Yazarın kendi yazıları burada değil, data/yazilar.json'da. 2026-12-11 (Turan): önceki taramanın (yazilar-tarama.md B) doğrulanan kayıtları da eklendi. tarih yoksa (TRT 2 sayfasında yayın tarihi yok) liste sonunda tarihsiz; url yoksa (Akşam Kitap Eki, yalnız TEİS kaynakçasında) bağlantısız künye. 2026-12-12: yazarın ilettiği iki Saruhanlı kitap çalışması haberi (Manisa Aktif Haber 22.07.2025, Manisa Meydan 25.08.2025) eklendi; başlık ve tarih sayfadan alındı. Aynı listedeki Manisa Manşet haberi zaten vardı. 2026-12-12 (yazar): TRT 2 yayın tarihi 11.11.2025 20.00; Akhisar (Akhisar Press 11.11.2017, 25.03.2019; Manisa'nın Sesi 04.06.2018 s.4, manisa.bel.tr arşivi) ve Sındırgı (Gazete Merhaba 06.05.2022, Sındırgı Belediyesi 04.07.2022) mektep haberleri eklendi; aynı gün Soma (Soma Gündem 16.10.2022, Soma Olay 23.02.2023 ve 19.06.2023; Soma Olay başlıklarında yalnız büyük harf ve \"Mektepde\" yazımı düzeltildi). Tarih/başlık sayfadan. Aynı gün Saruhanlı Uç Beyi mektebi: Manisa Manşet 07.02.2025, TDED Manisa 18.06.2025, TDED 06.07.2025, Saruhanlı İlçe MEM 01.08.2025 (başlıklarda yalnız büyük harf ve \"kurulu üyelerimi z\" yazım hatası düzeltildi). Aynı gün mektebin TDED Manisa 2025 ödülü: TDED Manisa 18.01.2026 (tören haberi; yazarın adı geçmiyor) ve Saruhanlı Kardelen 23.01.2026 s.4 (Talha Değerli; PDF'ten okundu). Yazarın kendi yazısı (ör. Litros \"Zeher Ali ve Öz Kavuşmalar\") yazilar.json'da kalır, orada atolye alanıyla bağlanır. atolye / proje alanı: kayıt o mektebin (atolyeler.json) ya da projenin (projeler.json) metninin altında da listelenir.",
   "basin": [
     {
+      "tarih": "2026-12-28",
+      "yayin": "Yüzyıl Gazetesi",
+      "yazar": "Ahmet Dur",
+      "baslik": "Çocukları Anadolu'nun kalbine götüren proje: Yunus Emre ve Dokuz Şehir okurlarla buluşuyor",
+      "tur": "tanitim",
+      "url": "https://www.yuzyilgazetesi.com.tr/haber-cocuklari-anadolunun-kalbine-goturen-proje-yunus-emre-ve-dokuz-sehir-okurlarla-bulusuyor-25605.html"
+    },
+    {
       "tarih": "2025-11-15",
       "yayin": "Manisa Manşet",
       "sayfa": "12. sayfa",
